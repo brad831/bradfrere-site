@@ -864,16 +864,16 @@
      "type": "grid",
      "items": [
       {
-       "src": "hero.png",
-       "ratio": "",
-       "caption": "Fig. 01 — Audio tie, FW24 / Look 02",
+       "src": "sd01.png",
+       "ratio": "4/5",
+       "caption": "Fig. 01 — Poet shirt, FW24 / Look 01",
        "fit": "cover",
        "bg": false
       },
       {
-       "src": "sd01.png",
-       "ratio": "4/5",
-       "caption": "Fig. 02 — Poet shirt, FW24 / Look 01",
+       "src": "hero.png",
+       "ratio": "",
+       "caption": "Fig. 02 — Audio tie, FW24 / Look 02",
        "fit": "cover",
        "bg": false
       }
