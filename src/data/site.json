@@ -1475,9 +1475,21 @@
      "type": "full",
      "items": [
       {
+       "src": "cc09.png",
+       "ratio": "",
+       "caption": "Fig. 08 — Ghetto-Garments wordmark",
+       "fit": "contain",
+       "bg": true
+      }
+     ]
+    },
+    {
+     "type": "full",
+     "items": [
+      {
        "src": "cc08.png",
        "ratio": "",
-       "caption": "Fig. 08 — Fabric swatches",
+       "caption": "Fig. 09 — Fabric swatches",
        "fit": "cover",
        "bg": true
       }
@@ -1632,12 +1644,12 @@
    "no": "10",
    "next": "experimental-club-solutions",
    "theme": {
-    "bg": "#4CF552",
+    "bg": "#DFF6DA",
     "fg": "#0D0D0D",
-    "muted": "#1D4D1F",
-    "muted2": "#173D19",
+    "muted": "#4A634A",
+    "muted2": "#2F452F",
     "rule": "#0D0D0D",
-    "hover": "#FFFFFF"
+    "hover": "#1E9E2A"
    }
   }
  },

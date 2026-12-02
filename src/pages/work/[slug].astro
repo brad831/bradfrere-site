@@ -3,6 +3,7 @@ import { Image } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
 import Header from '../../components/Header.astro';
 import JRow from '../../components/JRow.astro';
+import WorkIndex from '../../components/WorkIndex.astro';
 import { order, projects, img } from '../../lib';
 export function getStaticPaths() {
   return order.map((slug) => ({ params: { slug } }));
@@ -56,6 +57,7 @@ const ratio = (r: string) => r.replace('/', ' / ');
     </a>
   </div>
 </section>
+<WorkIndex current={slug!} />
 </main>
 <footer class="site-footer"><a href="/">← Index</a><a href="mailto:brad@bradfrere.co">brad@bradfrere.co</a><span>© 2026 Brad Frere</span></footer>
 </Base>

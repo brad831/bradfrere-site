@@ -1,0 +1,29 @@
+---
+import { Image } from 'astro:assets';
+import { ordered, img } from '../lib';
+interface Props { current: string }
+const { current } = Astro.props;
+---
+<section class="work-index" aria-labelledby="wi-h">
+  <div class="wi-head">
+    <h2 id="wi-h">All work</h2>
+    <a href="/#index">Index →</a>
+  </div>
+  <ol class="wi-list">
+    {ordered.map((p: any) => {
+      const here = p.slug === current;
+      const Tag = here ? 'div' : 'a';
+      return (
+        <li>
+          <Tag class:list={['wi-row', here && 'here']} href={here ? undefined : `/work/${p.slug}/`} aria-current={here ? 'page' : undefined}>
+            <span class="wi-thumb"><Image src={img(p.slug, p.thumb)} alt="" widths={[120, 240]} sizes="64px" loading="lazy" /></span>
+            <span class="wi-no"><span class="dot" style={`background:${p.color}`}></span>{p.no}</span>
+            <span class="wi-name">{p.name}{here && <span class="wi-here"> — you're here</span>}</span>
+            <span class="wi-work">{p.work}</span>
+            <span class="wi-sector">{p.indexSector}</span>
+          </Tag>
+        </li>
+      );
+    })}
+  </ol>
+</section>
