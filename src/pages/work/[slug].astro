@@ -2,6 +2,7 @@
 import { Image } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
 import Header from '../../components/Header.astro';
+import JRow from '../../components/JRow.astro';
 import { order, projects, img } from '../../lib';
 export function getStaticPaths() {
   return order.map((slug) => ({ params: { slug } }));
@@ -28,18 +29,7 @@ const ratio = (r: string) => r.replace('/', ' / ');
 
 <section class="gallery">
   {p.blocks.map((b: any, bi: number) => (
-    <div class:list={['ggrid', b.items.length === 1 && 'n1', b.items.length === 2 && 'wide']} style={`--n:${b.items.length}`}>
-      {b.items.map((it: any) => (
-        <figure>
-          <Image class="rise" src={img(slug!, it.src)} alt={it.caption.replace(/^Fig\. \d+ — /, '')}
-            widths={b.items.length === 1 ? [800, 1400, 2000, 2800] : [500, 900, 1400]}
-            sizes={b.items.length === 1 ? '100vw' : `(max-width: 640px) 50vw, ${Math.round(100 / b.items.length)}vw`}
-            loading={bi === 0 ? 'eager' : 'lazy'}
-            style={`aspect-ratio:${ratio(it.ratio)};object-fit:${it.fit};${it.bg ? 'background:#fff;' : ''}${it.fit === 'contain' ? 'padding:6% 0;' : ''}`} />
-          <figcaption>{it.caption}</figcaption>
-        </figure>
-      ))}
-    </div>
+    <JRow eager={bi === 0} items={b.items.map((it: any) => ({ src: img(slug!, it.src), alt: it.caption.replace(/^Fig\. \d+ — /, ''), caption: it.caption, bg: it.bg, contain: it.fit === 'contain' }))} />
   ))}
 </section>
 

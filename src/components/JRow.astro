@@ -1,0 +1,33 @@
+---
+// Justified row: every image keeps its own aspect ratio (no cropping);
+// widths are set so all images in a row share one height.
+// On phones, rows of 3+ are split into rows of 2.
+import { Image } from 'astro:assets';
+interface Item { src: ImageMetadata; alt: string; caption?: string; href?: string; label?: string; bg?: boolean; contain?: boolean }
+interface Props { items: Item[]; eager?: boolean; sizes?: string }
+const { items, eager = false } = Astro.props;
+const chunk = <T,>(a: T[], n: number) => a.reduce<T[][]>((r, x, i) => (i % n ? r[r.length - 1].push(x) : r.push([x]), r), []);
+const rowsDesk = [items];
+const rowsMob = items.length > 2 ? chunk(items, 2) : [items];
+const total = (row: Item[]) => row.reduce((s, it) => s + it.src.width / it.src.height, 0);
+---
+{[['d', rowsDesk], ['m', rowsMob]].map(([cls, rows]) => (
+  (rows as Item[][]).map((row) => (
+    <div class={`jrow ${cls}`}>
+      {row.map((it) => {
+        const r = it.src.width / it.src.height;
+        const vw = Math.round((r / total(row)) * 100);
+        const Tag = it.href ? 'a' : 'figure';
+        return (
+          <Tag class="jitem" href={it.href} style={`flex:${r.toFixed(4)} 1 0%`}>
+            {it.contain
+              ? <div class="contain-box"><Image class="rise" src={it.src} alt={it.alt} widths={[600, 1200]} sizes="50vw" loading={eager ? 'eager' : 'lazy'} /></div>
+              : <Image class="rise" src={it.src} alt={it.alt} widths={[400, 700, 1000, 1500, 2200]} sizes={`(max-width: 640px) ${cls === 'm' ? vw : 100}vw, ${vw}vw`} loading={eager ? 'eager' : 'lazy'} style={it.bg ? 'background:#fff' : undefined} />}
+            {it.label ? <div class="cap"><span class="cap-name">{it.label}</span><span>{it.caption}</span></div>
+              : it.caption && <figcaption>{it.caption}</figcaption>}
+          </Tag>
+        );
+      })}
+    </div>
+  ))
+))}

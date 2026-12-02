@@ -2,6 +2,7 @@
 import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import Header from '../components/Header.astro';
+import JRow from '../components/JRow.astro';
 import { ordered, archive, img } from '../lib';
 const featured = ordered.slice(0, 4);
 const featCaps: Record<string, string> = {
@@ -24,12 +25,7 @@ const pair = [img('nts-mixed-fruit', 'nts05.png'), img('advanced-labs', 'al07.jp
 </section>
 
 <section class="featured">
-  {featured.map((p, i) => (
-    <a class="tile" href={`/work/${p.slug}/`}>
-      <Image class="rise" src={img(p.slug, p.thumb)} alt={p.name} widths={[400, 700, 1000]} sizes="(max-width: 640px) 50vw, (max-width: 1024px) 50vw, 25vw" loading={i < 2 ? 'eager' : 'lazy'} />
-      <div class="cap"><span style="font-weight:500">{p.name}</span><span>Fig. {String(i + 1).padStart(2, '0')} — {featCaps[p.slug]}</span></div>
-    </a>
-  ))}
+  <JRow eager items={featured.map((p, i) => ({ src: img(p.slug, p.thumb), alt: p.name, href: `/work/${p.slug}/`, label: p.name, caption: `Fig. ${String(i + 1).padStart(2, '0')} — ${featCaps[p.slug]}` }))} />
 </section>
 
 <section class="index" id="index">
@@ -56,8 +52,7 @@ const pair = [img('nts-mixed-fruit', 'nts05.png'), img('advanced-labs', 'al07.jp
 </section>
 
 <section class="pair">
-  <Image class="rise" src={pair[0]} alt="NTS Radio Mixed Fruit label family" widths={[600, 1000, 1400]} sizes="(max-width: 640px) 100vw, 50vw" style="background:#fff" />
-  <Image class="rise" src={pair[1]} alt="Advanced Labs packaging" widths={[600, 1000, 1400]} sizes="(max-width: 640px) 100vw, 50vw" />
+  <JRow items={[{ src: pair[0], alt: 'NTS Radio Mixed Fruit label family', bg: true }, { src: pair[1], alt: 'Advanced Labs packaging' }]} />
 </section>
 
 <section class="g12 info" id="info">
