@@ -169,3 +169,9 @@ a.wi-row:hover .wi-name{text-decoration:underline;text-underline-offset:3px}
   .wi-no,.wi-work{display:none}
   .work-index{padding-bottom:64px}
 }
+
+/* name typewriter */
+.alias{white-space:nowrap}
+.caret{display:inline-block;width:2px;height:.9em;margin-left:2px;background:currentColor;vertical-align:-0.08em;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.caret{display:none}}

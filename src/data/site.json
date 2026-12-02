@@ -861,7 +861,7 @@
    ],
    "blocks": [
     {
-     "type": "full",
+     "type": "grid",
      "items": [
       {
        "src": "hero.png",
@@ -869,13 +869,7 @@
        "caption": "Fig. 01 — Audio tie, FW24 / Look 02",
        "fit": "cover",
        "bg": false
-      }
-     ]
-    },
-    {
-     "type": "grid",
-     "min": 340,
-     "items": [
+      },
       {
        "src": "sd01.png",
        "ratio": "4/5",

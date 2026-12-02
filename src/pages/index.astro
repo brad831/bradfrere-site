@@ -19,7 +19,7 @@ const pair = [img('nts-mixed-fruit', 'nts05.png'), img('advanced-labs', 'al07.jp
 <Header home />
 <main>
 <section class="g12 intro">
-  <h1>I'm Brad, an independent creative director in Los Angeles. I build <span class="serif">brand worlds</span>: the identity, products, campaigns and sound that make a brand feel like a place you can step into.</h1>
+  <h1>I'm <span class="alias" data-names='["Brad","Future","Saint Frere"]' aria-label="Brad"><span class="alias-text">Brad</span><span class="caret" aria-hidden="true"></span></span>, an independent creative director in Los Angeles. I build <span class="serif">brand worlds</span>: the identity, products, campaigns and sound that make a brand feel like a place you can step into.</h1>
   <p>10+ years in creative direction. Since 2020, I have built and led the in-house creative department of a global brand sold in 110+ markets. Collaborations with Jordan Brand, Soho House, Ron Herman and NTS Radio. Founder of Experimental Club Solutions.</p>
   <a class="cta" href="#contact">Start a project →</a>
 </section>
@@ -82,6 +82,25 @@ const pair = [img('nts-mixed-fruit', 'nts05.png'), img('advanced-labs', 'al07.jp
 <footer class="site-footer"><span>© 2026 Brad Frere</span><span>Los Angeles, CA</span></footer>
 
 <script>
+// typewriter: Brad -> Future -> Saint Frere -> Brad ...
+const al = document.querySelector<HTMLElement>('.alias');
+if (al && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const names: string[] = JSON.parse(al.dataset.names || '[]');
+  const out = al.querySelector('.alias-text')!;
+  let i = 0;
+  const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
+  (async () => {
+    await wait(2200);
+    for (;;) {
+      const cur = names[i]; const next = names[(i + 1) % names.length];
+      for (let k = cur.length; k >= 0; k--) { out.textContent = cur.slice(0, k); await wait(45); }
+      await wait(180);
+      for (let k = 1; k <= next.length; k++) { out.textContent = next.slice(0, k); await wait(70); }
+      i = (i + 1) % names.length;
+      await wait(i === 0 ? 4200 : 2000);
+    }
+  })();
+}
 const chips = document.querySelectorAll<HTMLButtonElement>('.chip');
 const rows = document.querySelectorAll<HTMLElement>('.row:not(.head)');
 chips.forEach((c) => c.addEventListener('click', () => {
