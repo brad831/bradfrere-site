@@ -6,10 +6,10 @@ import JRow from '../components/JRow.astro';
 import { ordered, archive, img } from '../lib';
 const featured = ordered.slice(0, 4);
 const featCaps: Record<string, string> = {
-  'experimental-club-solutions': 'Onboarding into the static, FW24',
-  'domain': 'Featuring Justin Rose',
-  'advanced-nutrients': 'SB1, Elite Series',
-  'millersroom': 'Lookbook, Look 01',
+  'experimental-club-solutions': 'Audio tie, FW24',
+  'domain': 'Episode art, ultramarine',
+  'advanced-nutrients': 'Launch key visual, Elite Series',
+  'millersroom': 'Classic, campaign poster',
 };
 const filters = ['All', 'Identity', 'Packaging', 'Campaign', 'Apparel', 'Music'];
 const rows = [...ordered.map((p) => ({ ...p, href: `/work/${p.slug}/` })), ...archive];
@@ -25,7 +25,7 @@ const pair = [img('nts-mixed-fruit', 'nts05.png'), img('advanced-labs', 'al07.jp
 </section>
 
 <section class="featured">
-  <JRow eager items={featured.map((p, i) => ({ src: img(p.slug, p.thumb), alt: p.name, href: `/work/${p.slug}/`, label: p.name, caption: `Fig. ${String(i + 1).padStart(2, '0')} — ${featCaps[p.slug]}` }))} />
+  <JRow eager perRow={2} items={featured.map((p, i) => ({ src: img(p.slug, p.thumb), alt: p.name, href: `/work/${p.slug}/`, label: p.name, caption: `Fig. ${String(i + 1).padStart(2, '0')} — ${featCaps[p.slug]}` }))} />
 </section>
 
 <section class="index" id="index">

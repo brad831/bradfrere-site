@@ -57,8 +57,8 @@
      "type": "full",
      "items": [
       {
-       "src": "an01.png",
-       "ratio": "16/9",
+       "src": "hero.png",
+       "ratio": "",
        "caption": "Fig. 01 — Launch key visual, Elite Series",
        "fit": "cover",
        "bg": false
@@ -200,7 +200,7 @@
     "Apparel"
    ],
    "indexSector": "Consumer products",
-   "thumb": "an03.png",
+   "thumb": "hero.png",
    "color": "#B8912F",
    "colorText": "#141414"
   },
@@ -253,9 +253,21 @@
      "type": "full",
      "items": [
       {
+       "src": "hero.png",
+       "ratio": "",
+       "caption": "Fig. 01 — Classic, campaign poster",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    },
+    {
+     "type": "full",
+     "items": [
+      {
        "src": "mr01.jpg",
        "ratio": "16/9",
-       "caption": "Fig. 01 — Campaign, group",
+       "caption": "Fig. 02 — Campaign, group",
        "fit": "cover",
        "bg": false
       }
@@ -268,14 +280,14 @@
       {
        "src": "mr02.png",
        "ratio": "1/1",
-       "caption": "Fig. 02 — delicious garments crew",
+       "caption": "Fig. 03 — delicious garments crew",
        "fit": "cover",
        "bg": true
       },
       {
        "src": "mr04.png",
        "ratio": "1/1",
-       "caption": "Fig. 03 — LA hoodie",
+       "caption": "Fig. 04 — LA hoodie",
        "fit": "cover",
        "bg": true
       }
@@ -288,21 +300,21 @@
       {
        "src": "mr05.jpg",
        "ratio": "2/3",
-       "caption": "Fig. 04 — Look 01",
+       "caption": "Fig. 05 — Look 01",
        "fit": "cover",
        "bg": false
       },
       {
        "src": "mr06.jpg",
        "ratio": "2/3",
-       "caption": "Fig. 05 — Look 02",
+       "caption": "Fig. 06 — Look 02",
        "fit": "cover",
        "bg": false
       },
       {
        "src": "mr07.jpg",
        "ratio": "2/3",
-       "caption": "Fig. 06 — Look 03",
+       "caption": "Fig. 07 — Look 03",
        "fit": "cover",
        "bg": false
       }
@@ -315,14 +327,14 @@
       {
        "src": "mr08.png",
        "ratio": "1/1",
-       "caption": "Fig. 07 — Shop (now)",
+       "caption": "Fig. 08 — Shop (now)",
        "fit": "cover",
        "bg": false
       },
       {
        "src": "mr09.png",
        "ratio": "1/1",
-       "caption": "Fig. 08 — Shop (now)",
+       "caption": "Fig. 09 — Shop (now)",
        "fit": "cover",
        "bg": false
       }
@@ -332,13 +344,6 @@
      "type": "grid",
      "min": 260,
      "items": [
-      {
-       "src": "mr10.png",
-       "ratio": "2/3",
-       "caption": "Fig. 09 — Classic",
-       "fit": "cover",
-       "bg": false
-      },
       {
        "src": "mr11.png",
        "ratio": "2/3",
@@ -379,7 +384,7 @@
     "Campaign"
    ],
    "indexSector": "Fashion",
-   "thumb": "mr05.jpg",
+   "thumb": "hero.png",
    "color": "#C9372C",
    "colorText": "#FFFFFF"
   },
@@ -699,11 +704,11 @@
      "type": "full",
      "items": [
       {
-       "src": "dom-wordmark.png",
-       "ratio": "21/9",
-       "caption": "Fig. 01 — Wordmark",
-       "fit": "contain",
-       "bg": true
+       "src": "hero.png",
+       "ratio": "",
+       "caption": "Fig. 01 — Episode art, ultramarine",
+       "fit": "cover",
+       "bg": false
       }
      ]
     },
@@ -711,11 +716,11 @@
      "type": "full",
      "items": [
       {
-       "src": "dom-ep1.png",
-       "ratio": "16/9",
-       "caption": "Fig. 02 — Episode art, ultramarine",
-       "fit": "cover",
-       "bg": false
+       "src": "dom-wordmark.png",
+       "ratio": "21/9",
+       "caption": "Fig. 02 — Wordmark",
+       "fit": "contain",
+       "bg": true
       }
      ]
     },
@@ -809,7 +814,7 @@
     "Music"
    ],
    "indexSector": "Music & culture · Ongoing",
-   "thumb": "dom-justin.jpg",
+   "thumb": "hero.png",
    "color": "#E10F1A",
    "colorText": "#FFFFFF"
   },
@@ -852,20 +857,25 @@
    ],
    "blocks": [
     {
+     "type": "full",
+     "items": [
+      {
+       "src": "hero.png",
+       "ratio": "",
+       "caption": "Fig. 01 — Audio tie, FW24 / Look 02",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    },
+    {
      "type": "grid",
      "min": 340,
      "items": [
       {
        "src": "sd01.png",
        "ratio": "4/5",
-       "caption": "Fig. 01 — Poet shirt, FW24 / Look 01",
-       "fit": "cover",
-       "bg": false
-      },
-      {
-       "src": "sd02.png",
-       "ratio": "4/5",
-       "caption": "Fig. 02 — Audio tie, FW24 / Look 02",
+       "caption": "Fig. 02 — Poet shirt, FW24 / Look 01",
        "fit": "cover",
        "bg": false
       }
@@ -967,7 +977,7 @@
     "Music"
    ],
    "indexSector": "Music & culture · Ongoing",
-   "thumb": "sd10.png",
+   "thumb": "hero.png",
    "color": "#1336D8",
    "colorText": "#FFFFFF"
   }
