@@ -5,7 +5,11 @@
   "advanced-nutrients",
   "millersroom",
   "nts-mixed-fruit",
-  "advanced-labs"
+  "advanced-labs",
+  "beautycon",
+  "happynotperfect",
+  "cool-casual-studios",
+  "themkids"
  ],
  "projects": {
   "advanced-nutrients": {
@@ -649,7 +653,7 @@
      "label": "identity, packaging and apparel built from a blank page"
     }
    ],
-   "next": "experimental-club-solutions",
+   "next": "beautycon",
    "no": "06",
    "work": "Identity, packaging system",
    "tags": [
@@ -980,46 +984,372 @@
    "thumb": "hero.png",
    "color": "#1336D8",
    "colorText": "#FFFFFF"
-  }
- },
- "archive": [
-  {
-   "no": "07",
+  },
+  "beautycon": {
+   "slug": "beautycon",
    "name": "Beautycon",
+   "sector": "Beauty & events · New York / Los Angeles · 2019",
+   "world": "",
+   "meta": [
+    {
+     "label": "Role",
+     "value": [
+      "Art Director",
+      "Through WeThem.Us"
+     ]
+    },
+    {
+     "label": "Services",
+     "value": [
+      "Event identity",
+      "Stage design",
+      "Event environments",
+      "Digital assets",
+      "Print collateral"
+     ]
+    }
+   ],
+   "h1": "Visual systems for Beautycon's New York and Los Angeles conventions, each drawing 20K+ attendees.",
+   "paras": [
+    "Directed the creative for Beautycon's flagship events at the Javits Center in New York and the Los Angeles Convention Center. Stage design, environments, digital assets and print were built as one system celebrating beauty, inclusivity and self-expression."
+   ],
+   "blocks": [
+    {
+     "type": "full",
+     "items": [
+      {
+       "src": "bc12.jpg",
+       "ratio": "",
+       "caption": "Fig. 01 — Event key visual",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    },
+    {
+     "type": "grid",
+     "items": [
+      {
+       "src": "bc01.jpg",
+       "ratio": "",
+       "caption": "Fig. 02 — Campaign",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "bc06.jpg",
+       "ratio": "",
+       "caption": "Fig. 03 — Artist card, Megan Thee Stallion",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    },
+    {
+     "type": "full",
+     "items": [
+      {
+       "src": "bc13.png",
+       "ratio": "",
+       "caption": "Fig. 04 — Event environments",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    }
+   ],
+   "stats": [
+    {
+     "value": "20K+",
+     "label": "attendees at each event"
+    },
+    {
+     "value": "2 cities",
+     "label": "New York and Los Angeles, one system"
+    }
+   ],
    "work": "Event identity, environments",
    "tags": [
     "Campaign"
    ],
-   "indexSector": "Beauty & events"
+   "indexSector": "Beauty & events",
+   "thumb": "bc01.jpg",
+   "color": "#D96A8E",
+   "colorText": "#FFFFFF",
+   "archive": true,
+   "no": "07",
+   "next": "happynotperfect"
   },
-  {
-   "no": "08",
+  "happynotperfect": {
+   "slug": "happynotperfect",
    "name": "HAPPYNOTPERFECT",
+   "sector": "Wellness · Mental health platform",
+   "world": "",
+   "meta": [
+    {
+     "label": "Role",
+     "value": [
+      "Art Director",
+      "Through WeThem.Us"
+     ]
+    },
+    {
+     "label": "Services",
+     "value": [
+      "Visual identity",
+      "Packaging",
+      "App & e-commerce",
+      "Social"
+     ]
+    }
+   ],
+   "h1": "A brand overhaul for a mental wellness app that Apple named App of the Day.",
+   "paras": [
+    "Reimagined HAPPYNOTPERFECT's visual identity, packaging and digital presence across e-commerce, the mobile app and social, for a platform built around mindfulness and emotional health."
+   ],
+   "blocks": [
+    {
+     "type": "full",
+     "items": [
+      {
+       "src": "hn03.png",
+       "ratio": "",
+       "caption": "Fig. 01 — App and web",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    },
+    {
+     "type": "grid",
+     "items": [
+      {
+       "src": "hn07.png",
+       "ratio": "",
+       "caption": "Fig. 02 — Apple App of the Day",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "hn05.jpg",
+       "ratio": "",
+       "caption": "Fig. 03 — Social",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    },
+    {
+     "type": "full",
+     "items": [
+      {
+       "src": "hn08.jpg",
+       "ratio": "",
+       "caption": "Fig. 04 — Campaign",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    }
+   ],
+   "stats": [
+    {
+     "value": "App of the Day",
+     "label": "featured by Apple"
+    },
+    {
+     "value": "3 channels",
+     "label": "e-commerce, app and social on one identity"
+    }
+   ],
    "work": "Brand overhaul, packaging, app (Apple App of the Day)",
    "tags": [
     "Identity",
     "Packaging"
    ],
-   "indexSector": "Wellness"
+   "indexSector": "Wellness",
+   "thumb": "hn07.png",
+   "color": "#5C8FD6",
+   "colorText": "#FFFFFF",
+   "archive": true,
+   "no": "08",
+   "next": "cool-casual-studios"
   },
-  {
-   "no": "09",
+  "cool-casual-studios": {
+   "slug": "cool-casual-studios",
    "name": "Cool&Casual Studios",
+   "sector": "Fashion & retail · Los Angeles",
+   "world": "",
+   "meta": [
+    {
+     "label": "Role",
+     "value": [
+      "Art Director, Designer",
+      "Through WeThem.Us"
+     ]
+    },
+    {
+     "label": "Services",
+     "value": [
+      "Branding",
+      "Apparel design",
+      "Social",
+      "Event flyers"
+     ]
+    }
+   ],
+   "h1": "A limited-edition tee for an LA vintage reseller that Virgil Abloh bought for himself.",
+   "paras": [
+    "Led branding, apparel design and social for one of Los Angeles' most recognized vintage resellers. The limited-edition tee drew wide industry attention, including a personal purchase by Virgil Abloh."
+   ],
+   "blocks": [
+    {
+     "type": "grid",
+     "items": [
+      {
+       "src": "cc02.jpg",
+       "ratio": "",
+       "caption": "Fig. 01 — The message",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "cc03.jpg",
+       "ratio": "",
+       "caption": "Fig. 02 — The tee",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    },
+    {
+     "type": "grid",
+     "items": [
+      {
+       "src": "cc04.png",
+       "ratio": "",
+       "caption": "Fig. 03 — 3rd Anniversary Showroom Party flyer",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "cc06.png",
+       "ratio": "",
+       "caption": "Fig. 04 — Estate Sale flyer",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    }
+   ],
+   "stats": [
+    {
+     "value": "Virgil Abloh",
+     "label": "bought the limited-edition tee personally"
+    },
+    {
+     "value": "Limited",
+     "label": "edition release"
+    }
+   ],
    "work": "Identity, apparel",
    "tags": [
     "Identity",
     "Apparel"
    ],
-   "indexSector": "Fashion & retail"
+   "indexSector": "Fashion & retail",
+   "thumb": "cc03.jpg",
+   "color": "#2F6B4F",
+   "colorText": "#FFFFFF",
+   "archive": true,
+   "no": "09",
+   "next": "themkids"
   },
-  {
-   "no": "10",
+  "themkids": {
+   "slug": "themkids",
    "name": "themkids.",
-   "work": "Casting platform, co-founder",
+   "sector": "Culture · Casting platform",
+   "world": "",
+   "meta": [
+    {
+     "label": "Role",
+     "value": [
+      "Art Director, Designer",
+      "Through WeThem.Us"
+     ]
+    },
+    {
+     "label": "Services",
+     "value": [
+      "Casting photography",
+      "Creative assets",
+      "Identity",
+      "Social"
+     ]
+    }
+   ],
+   "h1": "A casting platform and creative agency built around authentic, diverse representation.",
+   "paras": [
+    "Directed casting photography and the creative assets partner brands and editorial teams used to find talent, positioning themkids. as a trusted source for real representation in fashion and culture. It ran under the WeThem.Us umbrella as part of its larger agency work."
+   ],
+   "blocks": [
+    {
+     "type": "full",
+     "items": [
+      {
+       "src": "tk05.png",
+       "ratio": "",
+       "caption": "Fig. 01 — Wordmark",
+       "fit": "contain",
+       "bg": true
+      }
+     ]
+    },
+    {
+     "type": "grid",
+     "items": [
+      {
+       "src": "tk02.png",
+       "ratio": "",
+       "caption": "Fig. 02 — Casting call",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "tk03.png",
+       "ratio": "",
+       "caption": "Fig. 03 — Model call",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "tk04.png",
+       "ratio": "",
+       "caption": "Fig. 04 — Casting call",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    }
+   ],
+   "stats": [
+    {
+     "value": "Casting",
+     "label": "photography and assets for partner brands and editorial teams"
+    }
+   ],
+   "work": "Casting platform, creative assets",
    "tags": [
     "Campaign"
    ],
-   "indexSector": "Culture"
+   "indexSector": "Culture",
+   "thumb": "tk02.png",
+   "color": "#141414",
+   "colorText": "#FFFFFF",
+   "archive": true,
+   "no": "10",
+   "next": "experimental-club-solutions"
   }
- ]
+ },
+ "archive": []
 }
