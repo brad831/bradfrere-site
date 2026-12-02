@@ -1,0 +1,25 @@
+---
+interface Props { world?: string; no?: string; home?: boolean }
+const { world, no, home } = Astro.props;
+---
+<header class="site-header">
+  <a class="brand" href="/">Brad Frere</a>
+  <span class="muted hide-t">Independent creative direction</span>
+  <span class="muted hide-t now">
+    Los Angeles <span class="clock" data-clock></span>
+    {home ? <> · <span>● Now playing: Saint Frere, I Think We Said Enough</span></> : world && <> · World {no}: {world}</>}
+  </span>
+  <nav>
+    <a href={home ? '#index' : '/#index'}>Index</a>
+    <a href={home ? '#info' : '/#info'}>Information</a>
+    <a href={home ? '#contact' : '/#contact'}>Contact</a>
+  </nav>
+</header>
+<script>
+const els = document.querySelectorAll<HTMLElement>('[data-clock]');
+const tick = () => {
+  const t = new Date().toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit', hour12: false, timeZone: 'America/Los_Angeles' });
+  els.forEach((e) => (e.textContent = t));
+};
+tick(); setInterval(tick, 30000);
+</script>

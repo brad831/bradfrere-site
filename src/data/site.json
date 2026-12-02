@@ -1,0 +1,1015 @@
+{
+ "order": [
+  "experimental-club-solutions",
+  "domain",
+  "advanced-nutrients",
+  "millersroom",
+  "nts-mixed-fruit",
+  "advanced-labs"
+ ],
+ "projects": {
+  "advanced-nutrients": {
+   "slug": "advanced-nutrients",
+   "name": "Advanced Nutrients",
+   "sector": "Consumer products · Global · 2020–present",
+   "world": "black & gold",
+   "theme": {
+    "bg": "#0E0E0C",
+    "fg": "#F2EEE4",
+    "muted": "#B5AE9C",
+    "muted2": "#CFC8B6",
+    "rule": "rgba(242,238,228,0.45)",
+    "hover": "#C9A13B"
+   },
+   "meta": [
+    {
+     "label": "Services",
+     "value": [
+      "Creative direction",
+      "Naming",
+      "Packaging",
+      "Visual identity",
+      "Retail displays",
+      "Merchandise"
+     ]
+    },
+    {
+     "label": "Team",
+     "value": [
+      "Built and led the in-house creative department: 5 people, $500K annual budget"
+     ]
+    },
+    {
+     "label": "Worked with",
+     "value": [
+      "R&D, compliance, sales and executive leadership",
+      "External production partners"
+     ]
+    }
+   ],
+   "h1": "One premium line, built to read the same on a shelf in 110+ markets.",
+   "paras": [
+    "The 8th-generation range replaced a fragmented catalog with a single Elite Series: one naming logic, one packaging system and one set of retail displays that hold up in Los Angeles, Madrid or Bangkok, and pass compliance in each.",
+    "I led naming, packaging, the visual identity and retail displays, working with R&D, sales and compliance and outside production partners to ship an on-time, multi-million-dollar rollout. A lifestyle line of seasonal apparel and campaign photography carried the brand beyond the product."
+   ],
+   "blocks": [
+    {
+     "type": "full",
+     "items": [
+      {
+       "src": "an01.png",
+       "ratio": "16/9",
+       "caption": "Fig. 01 — Launch key visual, Elite Series",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    },
+    {
+     "type": "full",
+     "items": [
+      {
+       "src": "an02.png",
+       "ratio": "16/9",
+       "caption": "Fig. 02 — Visual identity overview",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    },
+    {
+     "type": "grid",
+     "min": 340,
+     "items": [
+      {
+       "src": "an03.png",
+       "ratio": "3/2",
+       "caption": "Fig. 03 — SB1, pack detail",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "an04.png",
+       "ratio": "3/2",
+       "caption": "Fig. 04 — Label system",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    },
+    {
+     "type": "grid",
+     "min": 340,
+     "items": [
+      {
+       "src": "an05.png",
+       "ratio": "16/9",
+       "caption": "Fig. 05 — Color",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "an06.png",
+       "ratio": "16/9",
+       "caption": "Fig. 06 — Badges",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    },
+    {
+     "type": "grid",
+     "min": 340,
+     "items": [
+      {
+       "src": "an07.png",
+       "ratio": "3/4",
+       "caption": "Fig. 07 — pH reference guide",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "an08.png",
+       "ratio": "3/4",
+       "caption": "Fig. 08 — Feeding guide",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    },
+    {
+     "type": "full",
+     "items": [
+      {
+       "src": "an09.jpg",
+       "ratio": "21/9",
+       "caption": "Fig. 09 — Lifestyle line, campaign",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    },
+    {
+     "type": "grid",
+     "min": 260,
+     "items": [
+      {
+       "src": "an14.jpg",
+       "ratio": "1/1",
+       "caption": "Fig. 10 — Lifestyle",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "an15.jpg",
+       "ratio": "1/1",
+       "caption": "Fig. 11 — Lifestyle",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "an20.jpg",
+       "ratio": "1/1",
+       "caption": "Fig. 12 — Lifestyle",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    }
+   ],
+   "stats": [
+    {
+     "value": "110+",
+     "label": "markets readied for an on-time, multi-million-dollar rollout"
+    },
+    {
+     "value": "Record",
+     "label": "commercial cycle the line contributed to, the most profitable in company history"
+    },
+    {
+     "value": "~$1M",
+     "label": "saved each year by moving agency work to an in-house freelance network"
+    }
+   ],
+   "next": "millersroom",
+   "no": "03",
+   "work": "Brand system, packaging, merchandise",
+   "tags": [
+    "Identity",
+    "Packaging",
+    "Apparel"
+   ],
+   "indexSector": "Consumer products",
+   "thumb": "an03.png",
+   "color": "#B8912F",
+   "colorText": "#141414"
+  },
+  "millersroom": {
+   "slug": "millersroom",
+   "name": "MILLERSROOM.",
+   "sector": "Fashion · Los Angeles",
+   "world": "ivory & red",
+   "theme": {
+    "bg": "#F4EFE4",
+    "fg": "#1A1714",
+    "muted": "#6E655A",
+    "muted2": "#4F473E",
+    "rule": "#1A1714",
+    "hover": "#C9372C"
+   },
+   "meta": [
+    {
+     "label": "Services",
+     "value": [
+      "Artistic direction",
+      "Identity",
+      "Apparel",
+      "Campaigns",
+      "Retail events"
+     ]
+    },
+    {
+     "label": "Collaborations",
+     "value": [
+      "Jordan Brand",
+      "Soho House",
+      "Ron Herman"
+     ]
+    },
+    {
+     "label": "Through",
+     "value": [
+      "WeThem.Us, Art Director"
+     ]
+    }
+   ],
+   "h1": "An LA vintage shop turned into a label people line up for.",
+   "paras": [
+    "MILLERSROOM. had a following for sourced vintage but no visual language of its own. The brief was a voice that could carry its own garments, its pop-ups and the brands that wanted to work with it.",
+    "Care-label typography, a hand-drawn red mark and a dry, flat tone: rules simple enough to run across tees, totes, flyers and storefronts without a designer in the room."
+   ],
+   "blocks": [
+    {
+     "type": "full",
+     "items": [
+      {
+       "src": "mr01.jpg",
+       "ratio": "16/9",
+       "caption": "Fig. 01 — Campaign, group",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    },
+    {
+     "type": "grid",
+     "min": 340,
+     "items": [
+      {
+       "src": "mr02.png",
+       "ratio": "1/1",
+       "caption": "Fig. 02 — delicious garments crew",
+       "fit": "cover",
+       "bg": true
+      },
+      {
+       "src": "mr04.png",
+       "ratio": "1/1",
+       "caption": "Fig. 03 — LA hoodie",
+       "fit": "cover",
+       "bg": true
+      }
+     ]
+    },
+    {
+     "type": "grid",
+     "min": 260,
+     "items": [
+      {
+       "src": "mr05.jpg",
+       "ratio": "2/3",
+       "caption": "Fig. 04 — Look 01",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "mr06.jpg",
+       "ratio": "2/3",
+       "caption": "Fig. 05 — Look 02",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "mr07.jpg",
+       "ratio": "2/3",
+       "caption": "Fig. 06 — Look 03",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    },
+    {
+     "type": "grid",
+     "min": 340,
+     "items": [
+      {
+       "src": "mr08.png",
+       "ratio": "1/1",
+       "caption": "Fig. 07 — Shop (now)",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "mr09.png",
+       "ratio": "1/1",
+       "caption": "Fig. 08 — Shop (now)",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    },
+    {
+     "type": "grid",
+     "min": 260,
+     "items": [
+      {
+       "src": "mr10.png",
+       "ratio": "2/3",
+       "caption": "Fig. 09 — Classic",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "mr11.png",
+       "ratio": "2/3",
+       "caption": "Fig. 10 — Limited",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "mr12.png",
+       "ratio": "2/3",
+       "caption": "Fig. 11 — Delicious Market at Ron Herman",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    }
+   ],
+   "stats": [
+    {
+     "value": "3",
+     "label": "brand collaborations: Jordan Brand, Soho House, Ron Herman"
+    },
+    {
+     "value": "Sold through",
+     "label": "capsule collections that sold through within their launch windows"
+    },
+    {
+     "value": "LA · NY",
+     "label": "pop-ups and appointment-only showrooms"
+    }
+   ],
+   "next": "nts-mixed-fruit",
+   "no": "04",
+   "work": "Identity, apparel, campaign",
+   "tags": [
+    "Identity",
+    "Apparel",
+    "Campaign"
+   ],
+   "indexSector": "Fashion",
+   "thumb": "mr05.jpg",
+   "color": "#C9372C",
+   "colorText": "#FFFFFF"
+  },
+  "nts-mixed-fruit": {
+   "slug": "nts-mixed-fruit",
+   "name": "NTS Radio — Mixed Fruit",
+   "sector": "Music & media · LA / London",
+   "world": "fruit-label yellow",
+   "theme": {
+    "bg": "#F2C230",
+    "fg": "#1A1A12",
+    "muted": "#4A3D0C",
+    "muted2": "#3A300A",
+    "rule": "#1A1A12",
+    "hover": "#B32A14"
+   },
+   "meta": [
+    {
+     "label": "Services",
+     "value": [
+      "Artistic direction",
+      "Identity system",
+      "Show artwork",
+      "Merchandise",
+      "Social"
+     ]
+    },
+    {
+     "label": "Collaborator",
+     "value": [
+      "Eddie Junior, DJ and host"
+     ]
+    },
+    {
+     "label": "Through",
+     "value": [
+      "WeThem.Us, Art Director"
+     ]
+    }
+   ],
+   "h1": "A sticker sheet the show can refresh every season without losing itself.",
+   "paras": [
+    "Mixed Fruit is Eddie Junior’s show on NTS Radio. The identity borrows from vintage produce labels: a family of badges, wordmarks and fruit that can be recombined for each episode, guest and season.",
+    "Because the system is modular, new artwork, merchandise and social posts come from the same parts, so the show stays recognizable while every week looks fresh."
+   ],
+   "blocks": [
+    {
+     "type": "full",
+     "items": [
+      {
+       "src": "nts05.png",
+       "ratio": "16/9",
+       "caption": "Fig. 01 — The label family",
+       "fit": "cover",
+       "bg": true
+      }
+     ]
+    },
+    {
+     "type": "full",
+     "items": [
+      {
+       "src": "nts01.png",
+       "ratio": "16/9",
+       "caption": "Fig. 02 — Core lockup",
+       "fit": "cover",
+       "bg": true
+      }
+     ]
+    },
+    {
+     "type": "grid",
+     "min": 260,
+     "items": [
+      {
+       "src": "nts02.png",
+       "ratio": "1/1",
+       "caption": "Fig. 03 — Episode art, guest mix",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "nts03.png",
+       "ratio": "1/1",
+       "caption": "Fig. 04 — Episode art template",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "nts04.png",
+       "ratio": "1/1",
+       "caption": "Fig. 05 — Episode art template",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    }
+   ],
+   "stats": [
+    {
+     "value": "Modular",
+     "label": "one set of labels, recombined per episode and season"
+    },
+    {
+     "value": "One kit",
+     "label": "artwork, merchandise and social built from the same parts"
+    }
+   ],
+   "next": "advanced-labs",
+   "no": "05",
+   "work": "Modular identity system",
+   "tags": [
+    "Identity",
+    "Music"
+   ],
+   "indexSector": "Music & media",
+   "thumb": "nts02.png",
+   "color": "#E0A815",
+   "colorText": "#141414"
+  },
+  "advanced-labs": {
+   "slug": "advanced-labs",
+   "name": "Advanced Labs",
+   "sector": "Consumer products · Multi-state",
+   "world": "charcoal & signal",
+   "theme": {
+    "bg": "#232526",
+    "fg": "#F1F1EC",
+    "muted": "#A9ADAF",
+    "muted2": "#C9CCCD",
+    "rule": "rgba(241,241,236,0.45)",
+    "hover": "#3FB4E8"
+   },
+   "meta": [
+    {
+     "label": "Services",
+     "value": [
+      "Creative direction",
+      "Identity",
+      "Packaging system",
+      "Compliance design",
+      "Apparel"
+     ]
+    },
+    {
+     "label": "Worked with",
+     "value": [
+      "Regulatory, vendor and production partners"
+     ]
+    }
+   ],
+   "h1": "Streetwear-led packaging that still passes compliance in every state.",
+   "paras": [
+    "Advanced Labs launched under Advanced Nutrients for a new generation of consumers. I built the identity from the ground up and carried it across flower jars, boxes, apparel and marketing.",
+    "Compliance panels became part of the look: bold numbered labels, code-like graphics and a strict grid, so regulatory copy reads as design rather than fine print across a multi-SKU, multi-state launch."
+   ],
+   "blocks": [
+    {
+     "type": "full",
+     "items": [
+      {
+       "src": "al01.png",
+       "ratio": "16/9",
+       "caption": "Fig. 01 — Launch visual",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    },
+    {
+     "type": "grid",
+     "min": 340,
+     "items": [
+      {
+       "src": "al02.png",
+       "ratio": "1/1",
+       "caption": "Fig. 02 — Flower jar",
+       "fit": "cover",
+       "bg": true
+      },
+      {
+       "src": "al03.png",
+       "ratio": "1/1",
+       "caption": "Fig. 03 — Box dieline",
+       "fit": "cover",
+       "bg": true
+      }
+     ]
+    },
+    {
+     "type": "grid",
+     "min": 340,
+     "items": [
+      {
+       "src": "al04.png",
+       "ratio": "32/10",
+       "caption": "Fig. 04 — Compliance label, No. 13",
+       "fit": "cover",
+       "bg": true
+      },
+      {
+       "src": "al05.png",
+       "ratio": "32/10",
+       "caption": "Fig. 05 — Compliance label, No. 12",
+       "fit": "cover",
+       "bg": true
+      }
+     ]
+    },
+    {
+     "type": "grid",
+     "min": 340,
+     "items": [
+      {
+       "src": "al06.jpg",
+       "ratio": "3/2",
+       "caption": "Fig. 06 — Glazed Donut",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "al07.jpg",
+       "ratio": "3/2",
+       "caption": "Fig. 07 — Strwbrry Cndy",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    },
+    {
+     "type": "grid",
+     "min": 340,
+     "items": [
+      {
+       "src": "al08.png",
+       "ratio": "1/1",
+       "caption": "Fig. 08 — Everyday Healing longsleeve",
+       "fit": "cover",
+       "bg": true
+      },
+      {
+       "src": "al10.png",
+       "ratio": "1/1",
+       "caption": "Fig. 09 — 100 Strains longsleeve",
+       "fit": "cover",
+       "bg": true
+      }
+     ]
+    }
+   ],
+   "stats": [
+    {
+     "value": "Multi-state",
+     "label": "compliant packaging system across SKUs and markets"
+    },
+    {
+     "value": "On time",
+     "label": "launch delivered with vendor and regulatory partners"
+    },
+    {
+     "value": "Ground up",
+     "label": "identity, packaging and apparel built from a blank page"
+    }
+   ],
+   "next": "experimental-club-solutions",
+   "no": "06",
+   "work": "Identity, packaging system",
+   "tags": [
+    "Identity",
+    "Packaging"
+   ],
+   "indexSector": "Consumer products",
+   "thumb": "al07.jpg",
+   "color": "#E8457A",
+   "colorText": "#141414"
+  },
+  "domain": {
+   "slug": "domain",
+   "name": "DOMAIN",
+   "sector": "Music & culture · Los Angeles",
+   "world": "red, white & ultramarine",
+   "theme": {
+    "bg": "#FFFFFF",
+    "fg": "#111111",
+    "muted": "#5E5E5E",
+    "muted2": "#3E3E3E",
+    "rule": "#111111",
+    "hover": "#E10F1A"
+   },
+   "meta": [
+    {
+     "label": "Services",
+     "value": [
+      "Creative direction",
+      "Identity",
+      "Event design",
+      "Radio series artwork",
+      "Social"
+     ]
+    },
+    {
+     "label": "Formats",
+     "value": [
+      "Club night: Midnight Service",
+      "Numbered radio series",
+      "Artist features"
+     ]
+    }
+   ],
+   "h1": "A Los Angeles club night and radio series that refuses to pick a genre.",
+   "paras": [
+    "DOMAIN runs as a late-night party, a numbered radio series and a run of artist features. Everything comes from one kit: a stretched, condensed wordmark, a star-tile mark, episode codes and a split frame that takes any photograph and any color.",
+    "Each release swaps the color and the image but keeps the grid, so a flyer, an episode thumbnail and a featured-artist portrait all read as DOMAIN at a glance."
+   ],
+   "blocks": [
+    {
+     "type": "full",
+     "items": [
+      {
+       "src": "dom-wordmark.png",
+       "ratio": "21/9",
+       "caption": "Fig. 01 — Wordmark",
+       "fit": "contain",
+       "bg": true
+      }
+     ]
+    },
+    {
+     "type": "full",
+     "items": [
+      {
+       "src": "dom-ep1.png",
+       "ratio": "16/9",
+       "caption": "Fig. 02 — Episode art, ultramarine",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    },
+    {
+     "type": "grid",
+     "min": 340,
+     "items": [
+      {
+       "src": "dom-ep2.png",
+       "ratio": "16/9",
+       "caption": "Fig. 03 — Episode art, acid green",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "dom-ep3.png",
+       "ratio": "16/9",
+       "caption": "Fig. 04 — Episode art, yellow",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    },
+    {
+     "type": "grid",
+     "min": 260,
+     "items": [
+      {
+       "src": "dom-flyer.png",
+       "ratio": "9/16",
+       "caption": "Fig. 05 — Midnight Service flyer",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "dom-soire.jpg",
+       "ratio": "9/16",
+       "caption": "Fig. 06 — Featuring Soiré",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "dom-luc.jpg",
+       "ratio": "9/16",
+       "caption": "Fig. 07 — Featuring LUC111E",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "dom-justin.jpg",
+       "ratio": "9/16",
+       "caption": "Fig. 08 — Featuring Justin Rose",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    },
+    {
+     "type": "full",
+     "items": [
+      {
+       "src": "dom-radio.png",
+       "ratio": "16/9",
+       "caption": "Fig. 09 — Radio 003",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    }
+   ],
+   "stats": [
+    {
+     "value": "3 formats",
+     "label": "club night, radio series and artist features from one identity kit"
+    },
+    {
+     "value": "Any image",
+     "label": "a split-frame system that takes any photograph and any color"
+    },
+    {
+     "value": "Numbered",
+     "label": "episode codes built for an ongoing series"
+    }
+   ],
+   "next": "advanced-nutrients",
+   "no": "02",
+   "work": "Club night, radio series, artist features",
+   "tags": [
+    "Identity",
+    "Campaign",
+    "Music"
+   ],
+   "indexSector": "Music & culture · Ongoing",
+   "thumb": "dom-justin.jpg",
+   "color": "#E10F1A",
+   "colorText": "#FFFFFF"
+  },
+  "experimental-club-solutions": {
+   "slug": "experimental-club-solutions",
+   "name": "Experimental Club Solutions",
+   "sector": "sensorydept. · 2018–present",
+   "world": "signal blue",
+   "theme": {
+    "bg": "#1336D8",
+    "fg": "#F4F4EF",
+    "muted": "#B9C4FF",
+    "muted2": "#D6DCFF",
+    "rule": "rgba(244,244,239,0.5)",
+    "hover": "#B9C4FF"
+   },
+   "meta": [
+    {
+     "label": "Services",
+     "value": [
+      "Creative direction",
+      "Visual identity",
+      "Garment design",
+      "Music",
+      "Photography & video",
+      "Web"
+     ]
+    },
+    {
+     "label": "Scope",
+     "value": [
+      "Concept, design, production and campaign direction, end to end"
+     ]
+    }
+   ],
+   "h1": "A label where the clothes, the records and the campaign are one piece of work.",
+   "paras": [
+    "sensorydept. takes the graphics of late-90s consumer electronics, MiniDisc players, audio cables, spec sheets, and cuts them onto workwear. Every drop ships with its own playlist, artwork and lookbook, all built from the same rules.",
+    "It now sits inside Experimental Club Solutions, the umbrella for my music as Saint Frere, apparel and events. It is where I test ideas before bringing them to clients: what happens when one person directs the product, the image and the sound."
+   ],
+   "blocks": [
+    {
+     "type": "grid",
+     "min": 340,
+     "items": [
+      {
+       "src": "sd01.png",
+       "ratio": "4/5",
+       "caption": "Fig. 01 — Poet shirt, FW24 / Look 01",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "sd02.png",
+       "ratio": "4/5",
+       "caption": "Fig. 02 — Audio tie, FW24 / Look 02",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    },
+    {
+     "type": "full",
+     "items": [
+      {
+       "src": "sd03.png",
+       "ratio": "32/7",
+       "caption": "Fig. 03 — Wordmarks",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    },
+    {
+     "type": "grid",
+     "min": 260,
+     "items": [
+      {
+       "src": "sd04.png",
+       "ratio": "1/1",
+       "caption": "Fig. 04 — Poet shirt, flat",
+       "fit": "cover",
+       "bg": true
+      },
+      {
+       "src": "sd06.jpg",
+       "ratio": "1/1",
+       "caption": "Fig. 05 — Portrait-print shirt, flat",
+       "fit": "cover",
+       "bg": true
+      },
+      {
+       "src": "sd12.jpg",
+       "ratio": "1/1",
+       "caption": "Fig. 06 — Click to be seen",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    },
+    {
+     "type": "full",
+     "items": [
+      {
+       "src": "sd10.png",
+       "ratio": "16/9",
+       "caption": "Fig. 07 — Onboarding into the static, playlist cover",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    },
+    {
+     "type": "grid",
+     "min": 340,
+     "items": [
+      {
+       "src": "sd08.png",
+       "ratio": "1/1",
+       "caption": "Fig. 08 — FW24 lookbook",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "sd13.png",
+       "ratio": "1/1",
+       "caption": "Fig. 09 — Portrait-print shirt, look",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    }
+   ],
+   "stats": [
+    {
+     "value": "Full authorship",
+     "label": "concept, garments, sound, photo and rollout from one hand"
+    },
+    {
+     "value": "2018–",
+     "label": "an ongoing practice, updated as releases ship"
+    }
+   ],
+   "next": "domain",
+   "listen": {
+    "title": "Saint Frere — I Think We Said Enough",
+    "url": ""
+   },
+   "no": "01",
+   "work": "Identity, apparel, music, campaign",
+   "tags": [
+    "Identity",
+    "Apparel",
+    "Campaign",
+    "Music"
+   ],
+   "indexSector": "Music & culture · Ongoing",
+   "thumb": "sd10.png",
+   "color": "#1336D8",
+   "colorText": "#FFFFFF"
+  }
+ },
+ "archive": [
+  {
+   "no": "07",
+   "name": "Beautycon",
+   "work": "Event identity, environments",
+   "tags": [
+    "Campaign"
+   ],
+   "indexSector": "Beauty & events"
+  },
+  {
+   "no": "08",
+   "name": "HAPPYNOTPERFECT",
+   "work": "Brand overhaul, packaging, app (Apple App of the Day)",
+   "tags": [
+    "Identity",
+    "Packaging"
+   ],
+   "indexSector": "Wellness"
+  },
+  {
+   "no": "09",
+   "name": "Cool&Casual Studios",
+   "work": "Identity, apparel",
+   "tags": [
+    "Identity",
+    "Apparel"
+   ],
+   "indexSector": "Fashion & retail"
+  },
+  {
+   "no": "10",
+   "name": "themkids.",
+   "work": "Casting platform, co-founder",
+   "tags": [
+    "Campaign"
+   ],
+   "indexSector": "Culture"
+  }
+ ]
+}

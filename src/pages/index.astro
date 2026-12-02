@@ -1,0 +1,115 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import Header from '../components/Header.astro';
+import { ordered, archive, img } from '../lib';
+const featured = ordered.slice(0, 4);
+const featCaps: Record<string, string> = {
+  'experimental-club-solutions': 'Onboarding into the static, FW24',
+  'domain': 'Featuring Justin Rose',
+  'advanced-nutrients': 'SB1, Elite Series',
+  'millersroom': 'Lookbook, Look 01',
+};
+const filters = ['All', 'Identity', 'Packaging', 'Campaign', 'Apparel', 'Music'];
+const rows = [...ordered.map((p) => ({ ...p, href: `/work/${p.slug}/` })), ...archive];
+const pair = [img('nts-mixed-fruit', 'nts05.png'), img('advanced-labs', 'al07.jpg')];
+---
+<Base title="Brad Frere — Independent creative direction, Los Angeles" description="Brad Frere is an independent creative director in Los Angeles building brand worlds: identity, products, campaigns and sound." ogImage={img('experimental-club-solutions', ordered[0].thumb)}>
+<Header home />
+<main>
+<section class="g12 intro">
+  <h1>I'm Brad, an independent creative director in Los Angeles. I build <span class="serif">brand worlds</span>: the identity, products, campaigns and sound that make a brand feel like a place you can step into.</h1>
+  <p>10+ years in creative direction. Since 2020, I have built and led the in-house creative department of a global brand sold in 110+ markets. Collaborations with Jordan Brand, Soho House, Ron Herman and NTS Radio. Founder of Experimental Club Solutions.</p>
+  <a class="cta" href="#contact">Start a project →</a>
+</section>
+
+<section class="featured">
+  {featured.map((p, i) => (
+    <a class="tile" href={`/work/${p.slug}/`}>
+      <Image class="rise" src={img(p.slug, p.thumb)} alt={p.name} widths={[400, 700, 1000]} sizes="(max-width: 640px) 50vw, (max-width: 1024px) 50vw, 25vw" loading={i < 2 ? 'eager' : 'lazy'} />
+      <div class="cap"><span style="font-weight:500">{p.name}</span><span>Fig. {String(i + 1).padStart(2, '0')} — {featCaps[p.slug]}</span></div>
+    </a>
+  ))}
+</section>
+
+<section class="index" id="index">
+  <div class="index-head">
+    <h2>Index</h2>
+    <div class="filters" role="group" aria-label="Filter projects">
+      {filters.map((f) => <button type="button" class="chip" data-filter={f} aria-pressed={f === 'All' ? 'true' : 'false'}>{f}</button>)}
+    </div>
+  </div>
+  <div class="row head" aria-hidden="true"><span>No.</span><span>Project</span><span>Work</span><span style="text-align:right">Sector</span></div>
+  {rows.map((r: any) => {
+    const Tag = r.href ? 'a' : 'div';
+    return (
+      <Tag class:list={['row', !r.thumb && 'noimg']} href={r.href} data-tags={r.tags.join(',')} data-color={r.color} data-text={r.colorText} data-name={r.name}>
+        {r.thumb ? <Image class="thumb" src={img(r.slug, r.thumb)} alt="" widths={[160, 480]} sizes="(max-width: 640px) 72px, 240px" loading="lazy" data-preview /> : <span class="thumb blank" aria-hidden="true"></span>}
+        <span class="no"><span class="dot" style={`background:${r.color ?? '#BDBCB6'}`}></span>{r.no}</span>
+        <span class="name">{r.name}</span>
+        <span class="work">{r.work}</span>
+        <span class="sector">{r.indexSector}</span>
+      </Tag>
+    );
+  })}
+  <div class="preview" aria-hidden="true"><img alt="" /><p></p></div>
+</section>
+
+<section class="pair">
+  <Image class="rise" src={pair[0]} alt="NTS Radio Mixed Fruit label family" widths={[600, 1000, 1400]} sizes="(max-width: 640px) 100vw, 50vw" style="background:#fff" />
+  <Image class="rise" src={pair[1]} alt="Advanced Labs packaging" widths={[600, 1000, 1400]} sizes="(max-width: 640px) 100vw, 50vw" />
+</section>
+
+<section class="g12 info" id="info">
+  <h2 class="span-label">How I work</h2>
+  <div class="span-wide cols3">
+    <div><p class="t">Brand worlds</p><p>Identity, architecture and art direction for brands being built or rebuilt.</p></div>
+    <div><p class="t">Campaigns</p><p>Launches, collections and collaborations, from first idea to the last asset.</p></div>
+    <div><p class="t">External creative director</p><p>Ongoing leadership for a small number of brands at a time.</p></div>
+  </div>
+  <h2 class="span-label">Selected clients</h2>
+  <div class="span-wide">
+    <p class="clients">Advanced Nutrients, Advanced Labs, Beautycon, Cool&amp;Casual Studios, HAPPYNOTPERFECT, Jordan Brand*, MILLERSROOM., NTS Radio, Ron Herman*, Soho House*</p>
+    <p class="foot-note" style="margin-top:12px">* Through MILLERSROOM. collaborations</p>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="g12">
+    <h2 class="span-label" style="margin:0;font-size:14px;font-weight:600">Contact</h2>
+    <div class="span-wide">
+      <a class="mail" href="mailto:brad@bradfrere.co?subject=New%20project">brad@bradfrere.co</a>
+      <p class="muted2" style="margin:16px 0 0;color:var(--muted2)">Open to select projects and creative direction retainers.</p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer"><span>© 2026 Brad Frere</span><span>Los Angeles, CA</span></footer>
+
+<script>
+const chips = document.querySelectorAll<HTMLButtonElement>('.chip');
+const rows = document.querySelectorAll<HTMLElement>('.row:not(.head)');
+chips.forEach((c) => c.addEventListener('click', () => {
+  const f = c.dataset.filter!;
+  chips.forEach((x) => x.setAttribute('aria-pressed', String(x === c)));
+  rows.forEach((r) => { r.hidden = f !== 'All' && !(r.dataset.tags || '').split(',').includes(f); });
+}));
+if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
+  const pv = document.querySelector<HTMLElement>('.preview')!;
+  const pimg = pv.querySelector('img')!; const pcap = pv.querySelector('p')!;
+  rows.forEach((r) => {
+    const t = r.querySelector<HTMLImageElement>('img[data-preview]');
+    if (!t) return;
+    r.addEventListener('mouseenter', () => {
+      pimg.src = t.currentSrc || t.src; pv.style.background = r.dataset.color || '#141414';
+      pcap.textContent = r.dataset.name || ''; pcap.style.color = r.dataset.text || '#fff'; pv.classList.add('on');
+    });
+    r.addEventListener('mousemove', (e) => {
+      const x = Math.min(e.clientX + 24, innerWidth - 260); const y = Math.max(16, Math.min(e.clientY - 160, innerHeight - 340));
+      pv.style.transform = `translate(${x}px, ${y}px)`;
+    });
+    r.addEventListener('mouseleave', () => pv.classList.remove('on'));
+  });
+}
+</script>
+</Base>

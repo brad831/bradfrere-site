@@ -1,0 +1,71 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../../layouts/Base.astro';
+import Header from '../../components/Header.astro';
+import { order, projects, img } from '../../lib';
+export function getStaticPaths() {
+  return order.map((slug) => ({ params: { slug } }));
+}
+const { slug } = Astro.params;
+const p = projects[slug!];
+const n = projects[p.next];
+const firstImg = p.blocks[0].items[0];
+const ratio = (r: string) => r.replace('/', ' / ');
+---
+<Base title={`${p.name} — Brad Frere`} description={p.h1} ogImage={img(slug!, p.thumb)} theme={p.theme}>
+<Header world={p.world} no={p.no} />
+<main>
+<section class="g12 case-intro">
+  <div class="case-meta">
+    <div><p class="k">{p.name}</p><p>{p.sector}</p></div>
+    {p.meta.map((m: any) => <div><p class="k">{m.label}</p><p>{m.value.map((v: string, i: number) => <>{i > 0 && <br />}{v}</>)}</p></div>)}
+  </div>
+  <div class="case-story">
+    <h1>{p.h1}</h1>
+    {p.paras.map((t: string) => <p>{t}</p>)}
+  </div>
+</section>
+
+<section class="gallery">
+  {p.blocks.map((b: any, bi: number) => (
+    <div class:list={['ggrid', b.items.length === 1 && 'n1', b.items.length === 2 && 'wide']} style={`--n:${b.items.length}`}>
+      {b.items.map((it: any) => (
+        <figure>
+          <Image class="rise" src={img(slug!, it.src)} alt={it.caption.replace(/^Fig\. \d+ — /, '')}
+            widths={b.items.length === 1 ? [800, 1400, 2000, 2800] : [500, 900, 1400]}
+            sizes={b.items.length === 1 ? '100vw' : `(max-width: 640px) 50vw, ${Math.round(100 / b.items.length)}vw`}
+            loading={bi === 0 ? 'eager' : 'lazy'}
+            style={`aspect-ratio:${ratio(it.ratio)};object-fit:${it.fit};${it.bg ? 'background:#fff;' : ''}${it.fit === 'contain' ? 'padding:6% 0;' : ''}`} />
+          <figcaption>{it.caption}</figcaption>
+        </figure>
+      ))}
+    </div>
+  ))}
+</section>
+
+<section class="g12 result">
+  <p class="lbl">Result</p>
+  <div class="stats">
+    {p.stats.map((s: any) => <div><p class="v">{s.value}</p><p class="l">{s.label}</p></div>)}
+  </div>
+</section>
+
+{p.listen && (
+  <section class="g12 listen">
+    <p class="span-label" style="margin:0;font-weight:600">Listen</p>
+    <div class="bar"><span>{p.listen.title}</span>{p.listen.url && <a href={p.listen.url}>Listen ↗</a>}</div>
+  </section>
+)}
+
+<section class="next">
+  <div class="g12">
+    <p class="span-label" style="margin:0;font-weight:600">Next</p>
+    <a href={`/work/${n.slug}/`}>
+      <span class="t">{n.name}</span>
+      <Image src={img(n.slug, n.thumb)} alt={n.name} widths={[500, 900, 1300]} sizes="(max-width: 1024px) 100vw, 40vw" loading="lazy" />
+    </a>
+  </div>
+</section>
+</main>
+<footer class="site-footer"><a href="/">← Index</a><a href="mailto:brad@bradfrere.co">brad@bradfrere.co</a><span>© 2026 Brad Frere</span></footer>
+</Base>
