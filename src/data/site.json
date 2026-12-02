@@ -989,7 +989,7 @@
    "slug": "beautycon",
    "name": "Beautycon",
    "sector": "Beauty & events · New York / Los Angeles · 2019",
-   "world": "",
+   "world": "Beautycon pink",
    "meta": [
     {
      "label": "Role",
@@ -1004,23 +1004,32 @@
       "Event identity",
       "Stage design",
       "Event environments",
+      "Signage",
       "Digital assets",
+      "Social",
       "Print collateral"
+     ]
+    },
+    {
+     "label": "Worked with",
+     "value": [
+      "Beautycon brand, marketing and event teams"
      ]
     }
    ],
    "h1": "Visual systems for Beautycon's New York and Los Angeles conventions, each drawing 20K+ attendees.",
    "paras": [
-    "Directed the creative for Beautycon's flagship events at the Javits Center in New York and the Los Angeles Convention Center. Stage design, environments, digital assets and print were built as one system celebrating beauty, inclusivity and self-expression."
+    "Beautycon is a cultural movement built around beauty, inclusivity and self-expression. Working with its brand, marketing and event teams, I designed and rolled out the visual systems for the flagship conventions at the Javits Center in New York and the Los Angeles Convention Center.",
+    "One identity ran through everything: title cards, artist announcements, stage design, onsite signage, digital assets and print. The bold, cohesive look was built to resonate with a diverse, global audience, lift social engagement and drive onsite activation, reinforcing Beautycon's place as a leading voice in beauty and culture."
    ],
    "blocks": [
     {
      "type": "full",
      "items": [
       {
-       "src": "bc12.jpg",
+       "src": "bc01.jpg",
        "ratio": "",
-       "caption": "Fig. 01 — Event key visual",
+       "caption": "Fig. 01 — Beautycon",
        "fit": "cover",
        "bg": false
       }
@@ -1030,16 +1039,90 @@
      "type": "grid",
      "items": [
       {
-       "src": "bc01.jpg",
+       "src": "",
+       "raw": "/media/bc02.webp",
+       "w": 900,
+       "h": 900,
+       "caption": "Fig. 02 — Title card, New York",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "",
+       "raw": "/media/bc03.webp",
+       "w": 900,
+       "h": 900,
+       "caption": "Fig. 03 — Title card, Los Angeles",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    },
+    {
+     "type": "grid",
+     "items": [
+      {
+       "src": "",
+       "raw": "/media/bc04.webp",
+       "w": 720,
+       "h": 720,
+       "caption": "Fig. 04 — Campaign motion",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "bc05.png",
        "ratio": "",
-       "caption": "Fig. 02 — Campaign",
+       "caption": "Fig. 05 — Social",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    },
+    {
+     "type": "grid",
+     "items": [
+      {
+       "src": "bc07.jpg",
+       "ratio": "",
+       "caption": "Fig. 06 — Artist card, Cardi B",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "bc08.jpg",
+       "ratio": "",
+       "caption": "Fig. 07 — Artist card, French Montana",
        "fit": "cover",
        "bg": false
       },
       {
        "src": "bc06.jpg",
        "ratio": "",
-       "caption": "Fig. 03 — Artist card, Megan Thee Stallion",
+       "caption": "Fig. 08 — Artist card, Megan Thee Stallion",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    },
+    {
+     "type": "grid",
+     "items": [
+      {
+       "src": "",
+       "raw": "/media/bc09.webp",
+       "w": 900,
+       "h": 900,
+       "caption": "Fig. 09 — Festival signage",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "",
+       "raw": "/media/bc10.webp",
+       "w": 720,
+       "h": 720,
+       "caption": "Fig. 10 — Signage, live",
        "fit": "cover",
        "bg": false
       }
@@ -1049,9 +1132,40 @@
      "type": "full",
      "items": [
       {
+       "src": "bc11.jpg",
+       "ratio": "",
+       "caption": "Fig. 11 — Brand book",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    },
+    {
+     "type": "grid",
+     "items": [
+      {
+       "src": "bc12.jpg",
+       "ratio": "",
+       "caption": "Fig. 12 — Event identity",
+       "fit": "cover",
+       "bg": false
+      },
+      {
        "src": "bc13.png",
        "ratio": "",
-       "caption": "Fig. 04 — Event environments",
+       "caption": "Fig. 13 — Event identity",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    },
+    {
+     "type": "full",
+     "items": [
+      {
+       "src": "bc14.png",
+       "ratio": "",
+       "caption": "Fig. 14 — Typography",
        "fit": "cover",
        "bg": false
       }
@@ -1061,11 +1175,15 @@
    "stats": [
     {
      "value": "20K+",
-     "label": "attendees at each event"
+     "label": "attendees at each convention"
     },
     {
      "value": "2 cities",
-     "label": "New York and Los Angeles, one system"
+     "label": "New York (Javits Center) and Los Angeles (Convention Center)"
+    },
+    {
+     "value": "One system",
+     "label": "stage, signage, digital and print unified"
     }
    ],
    "work": "Event identity, environments",
@@ -1076,15 +1194,22 @@
    "thumb": "bc01.jpg",
    "color": "#D96A8E",
    "colorText": "#FFFFFF",
-   "archive": true,
    "no": "07",
-   "next": "happynotperfect"
+   "next": "happynotperfect",
+   "theme": {
+    "bg": "#F9D3D9",
+    "fg": "#1C0E10",
+    "muted": "#7A4A52",
+    "muted2": "#4E2E33",
+    "rule": "#1C0E10",
+    "hover": "#D7322A"
+   }
   },
   "happynotperfect": {
    "slug": "happynotperfect",
    "name": "HAPPYNOTPERFECT",
    "sector": "Wellness · Mental health platform",
-   "world": "",
+   "world": "calm blue",
    "meta": [
     {
      "label": "Role",
@@ -1099,22 +1224,31 @@
       "Visual identity",
       "Packaging",
       "App & e-commerce",
+      "Campaigns",
+      "Retail collateral",
       "Social"
+     ]
+    },
+    {
+     "label": "Worked with",
+     "value": [
+      "Product, marketing and leadership teams"
      ]
     }
    ],
    "h1": "A brand overhaul for a mental wellness app that Apple named App of the Day.",
    "paras": [
-    "Reimagined HAPPYNOTPERFECT's visual identity, packaging and digital presence across e-commerce, the mobile app and social, for a platform built around mindfulness and emotional health."
+    "HAPPYNOTPERFECT is a mental wellness company built around mindfulness and emotional health. I led its brand transformation, reimagining the visual identity, packaging and digital presence to connect with a growing global audience.",
+    "Working with product, marketing and leadership, I aligned the creative with the business goals across e-commerce, the mobile app and social, and designed campaigns and collateral that lifted the brand's positioning and supported growth through retail partnerships and digital acquisition."
    ],
    "blocks": [
     {
      "type": "full",
      "items": [
       {
-       "src": "hn03.png",
+       "src": "hn07.png",
        "ratio": "",
-       "caption": "Fig. 01 — App and web",
+       "caption": "Fig. 01 — Apple App of the Day",
        "fit": "cover",
        "bg": false
       }
@@ -1124,28 +1258,80 @@
      "type": "grid",
      "items": [
       {
-       "src": "hn07.png",
+       "src": "hn02.png",
        "ratio": "",
-       "caption": "Fig. 02 — Apple App of the Day",
+       "caption": "Fig. 02 — Website",
        "fit": "cover",
        "bg": false
       },
       {
-       "src": "hn05.jpg",
+       "src": "hn03.png",
        "ratio": "",
-       "caption": "Fig. 03 — Social",
+       "caption": "Fig. 03 — App screens",
        "fit": "cover",
        "bg": false
       }
      ]
     },
     {
-     "type": "full",
+     "type": "grid",
      "items": [
+      {
+       "src": "hn04.jpg",
+       "ratio": "",
+       "caption": "Fig. 04 — Social",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "hn05.jpg",
+       "ratio": "",
+       "caption": "Fig. 05 — Social",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "hn06.jpg",
+       "ratio": "",
+       "caption": "Fig. 06 — Social",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    },
+    {
+     "type": "grid",
+     "items": [
+      {
+       "src": "hn09.jpg",
+       "ratio": "",
+       "caption": "Fig. 07 — Campaign, The Community",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "hn10.jpg",
+       "ratio": "",
+       "caption": "Fig. 08 — Campaign, The Mental Health Revolution",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    },
+    {
+     "type": "grid",
+     "items": [
+      {
+       "src": "hn11.jpg",
+       "ratio": "",
+       "caption": "Fig. 09 — Campaign, The Growth of Mindful Apps",
+       "fit": "cover",
+       "bg": false
+      },
       {
        "src": "hn08.jpg",
        "ratio": "",
-       "caption": "Fig. 04 — Campaign",
+       "caption": "Fig. 10 — Campaign, Enough Is Enough",
        "fit": "cover",
        "bg": false
       }
@@ -1160,6 +1346,10 @@
     {
      "value": "3 channels",
      "label": "e-commerce, app and social on one identity"
+    },
+    {
+     "value": "Retail + digital",
+     "label": "campaigns supporting retail partnerships and digital acquisition"
     }
    ],
    "work": "Brand overhaul, packaging, app (Apple App of the Day)",
@@ -1171,15 +1361,22 @@
    "thumb": "hn07.png",
    "color": "#5C8FD6",
    "colorText": "#FFFFFF",
-   "archive": true,
    "no": "08",
-   "next": "cool-casual-studios"
+   "next": "cool-casual-studios",
+   "theme": {
+    "bg": "#E3ECF7",
+    "fg": "#13213A",
+    "muted": "#556684",
+    "muted2": "#3A4A66",
+    "rule": "#13213A",
+    "hover": "#2F6FD6"
+   }
   },
   "cool-casual-studios": {
    "slug": "cool-casual-studios",
    "name": "Cool&Casual Studios",
    "sector": "Fashion & retail · Los Angeles",
-   "world": "",
+   "world": "showroom mint",
    "meta": [
     {
      "label": "Role",
@@ -1193,6 +1390,7 @@
      "value": [
       "Branding",
       "Apparel design",
+      "Production",
       "Social",
       "Event flyers"
      ]
@@ -1200,23 +1398,17 @@
    ],
    "h1": "A limited-edition tee for an LA vintage reseller that Virgil Abloh bought for himself.",
    "paras": [
-    "Led branding, apparel design and social for one of Los Angeles' most recognized vintage resellers. The limited-edition tee drew wide industry attention, including a personal purchase by Virgil Abloh."
+    "Cool&Casual Studios is one of Los Angeles' most recognized vintage resellers. I was commissioned to lead its branding, apparel design and social creative.",
+    "The limited-edition tee I designed drew real industry attention, including a personal purchase by Virgil Abloh. I took it from concept through production, balancing cultural relevance with retail appeal, and built the flyers and messaging around it that set the shop apart in LA's streetwear and vintage scene."
    ],
    "blocks": [
     {
-     "type": "grid",
+     "type": "full",
      "items": [
-      {
-       "src": "cc02.jpg",
-       "ratio": "",
-       "caption": "Fig. 01 — The message",
-       "fit": "cover",
-       "bg": false
-      },
       {
        "src": "cc03.jpg",
        "ratio": "",
-       "caption": "Fig. 02 — The tee",
+       "caption": "Fig. 01 — The tee",
        "fit": "cover",
        "bg": false
       }
@@ -1226,18 +1418,68 @@
      "type": "grid",
      "items": [
       {
+       "src": "cc02.jpg",
+       "ratio": "",
+       "caption": "Fig. 02 — The message",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "cc07.png",
+       "ratio": "",
+       "caption": "Fig. 03 — Blank tee and fabric line",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    },
+    {
+     "type": "full",
+     "items": [
+      {
+       "src": "cc01.png",
+       "ratio": "",
+       "caption": "Fig. 04 — Wordmark",
+       "fit": "contain",
+       "bg": true
+      }
+     ]
+    },
+    {
+     "type": "grid",
+     "items": [
+      {
        "src": "cc04.png",
        "ratio": "",
-       "caption": "Fig. 03 — 3rd Anniversary Showroom Party flyer",
+       "caption": "Fig. 05 — 3rd Anniversary Showroom Party",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "cc05.jpg",
+       "ratio": "",
+       "caption": "Fig. 06 — Something New, opening night",
        "fit": "cover",
        "bg": false
       },
       {
        "src": "cc06.png",
        "ratio": "",
-       "caption": "Fig. 04 — Estate Sale flyer",
+       "caption": "Fig. 07 — 4-Day Estate Sale",
        "fit": "cover",
        "bg": false
+      }
+     ]
+    },
+    {
+     "type": "full",
+     "items": [
+      {
+       "src": "cc08.png",
+       "ratio": "",
+       "caption": "Fig. 08 — Fabric swatches",
+       "fit": "cover",
+       "bg": true
       }
      ]
     }
@@ -1248,8 +1490,12 @@
      "label": "bought the limited-edition tee personally"
     },
     {
-     "value": "Limited",
-     "label": "edition release"
+     "value": "Concept → production",
+     "label": "garment, flyers and messaging from one hand"
+    },
+    {
+     "value": "LA",
+     "label": "positioned within the streetwear and vintage market"
     }
    ],
    "work": "Identity, apparel",
@@ -1261,15 +1507,22 @@
    "thumb": "cc03.jpg",
    "color": "#2F6B4F",
    "colorText": "#FFFFFF",
-   "archive": true,
    "no": "09",
-   "next": "themkids"
+   "next": "themkids",
+   "theme": {
+    "bg": "#DDF3E6",
+    "fg": "#0F2A1D",
+    "muted": "#4C6B5B",
+    "muted2": "#33503F",
+    "rule": "#0F2A1D",
+    "hover": "#1F7A4D"
+   }
   },
   "themkids": {
    "slug": "themkids",
    "name": "themkids.",
    "sector": "Culture · Casting platform",
-   "world": "",
+   "world": "casting green",
    "meta": [
     {
      "label": "Role",
@@ -1282,24 +1535,46 @@
      "label": "Services",
      "value": [
       "Casting photography",
-      "Creative assets",
       "Identity",
+      "Landing page",
+      "Casting calls",
       "Social"
+     ]
+    },
+    {
+     "label": "Worked with",
+     "value": [
+      "Partner brands and editorial teams"
      ]
     }
    ],
    "h1": "A casting platform and creative agency built around authentic, diverse representation.",
    "paras": [
-    "Directed casting photography and the creative assets partner brands and editorial teams used to find talent, positioning themkids. as a trusted source for real representation in fashion and culture. It ran under the WeThem.Us umbrella as part of its larger agency work."
+    "themkids. connects brands and editorial teams with real, diverse talent for fashion and culture projects. I directed its casting photography and the creative assets partners used, positioning it as a trusted source for authentic representation.",
+    "It ran under the WeThem.Us umbrella and was integrated into the agency's larger initiatives. The identity, casting-call series and landing page share the same loose, hand-drawn energy."
    ],
    "blocks": [
     {
      "type": "full",
      "items": [
       {
+       "src": "",
+       "raw": "/media/tk01.webp",
+       "w": 900,
+       "h": 586,
+       "caption": "Fig. 01 — Landing page",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    },
+    {
+     "type": "full",
+     "items": [
+      {
        "src": "tk05.png",
        "ratio": "",
-       "caption": "Fig. 01 — Wordmark",
+       "caption": "Fig. 02 — Wordmark",
        "fit": "contain",
        "bg": true
       }
@@ -1311,21 +1586,21 @@
       {
        "src": "tk02.png",
        "ratio": "",
-       "caption": "Fig. 02 — Casting call",
+       "caption": "Fig. 03 — Casting call, Martes",
        "fit": "cover",
        "bg": false
       },
       {
        "src": "tk03.png",
        "ratio": "",
-       "caption": "Fig. 03 — Model call",
+       "caption": "Fig. 04 — Model call",
        "fit": "cover",
        "bg": false
       },
       {
        "src": "tk04.png",
        "ratio": "",
-       "caption": "Fig. 04 — Casting call",
+       "caption": "Fig. 05 — Casting call, Tuesday",
        "fit": "cover",
        "bg": false
       }
@@ -1336,6 +1611,14 @@
     {
      "value": "Casting",
      "label": "photography and assets for partner brands and editorial teams"
+    },
+    {
+     "value": "Diverse",
+     "label": "representation in fashion and culture projects"
+    },
+    {
+     "value": "WeThem.Us",
+     "label": "integrated into the agency's larger initiatives"
     }
    ],
    "work": "Casting platform, creative assets",
@@ -1346,9 +1629,16 @@
    "thumb": "tk02.png",
    "color": "#141414",
    "colorText": "#FFFFFF",
-   "archive": true,
    "no": "10",
-   "next": "experimental-club-solutions"
+   "next": "experimental-club-solutions",
+   "theme": {
+    "bg": "#4CF552",
+    "fg": "#0D0D0D",
+    "muted": "#1D4D1F",
+    "muted2": "#173D19",
+    "rule": "#0D0D0D",
+    "hover": "#FFFFFF"
+   }
   }
  },
  "archive": []

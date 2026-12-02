@@ -18,7 +18,7 @@ const ratio = (r: string) => r.replace('/', ' / ');
 <main>
 <section class="g12 case-intro">
   <div class="case-meta">
-    <div>{p.archive && <p class="muted" style="margin-bottom:4px">Archive</p>}<p class="k">{p.name}</p><p>{p.sector}</p></div>
+    <div><p class="k">{p.name}</p><p>{p.sector}</p></div>
     {p.meta.map((m: any) => <div><p class="k">{m.label}</p><p>{m.value.map((v: string, i: number) => <>{i > 0 && <br />}{v}</>)}</p></div>)}
   </div>
   <div class="case-story">
@@ -29,7 +29,7 @@ const ratio = (r: string) => r.replace('/', ' / ');
 
 <section class="gallery">
   {p.blocks.map((b: any, bi: number) => (
-    <JRow eager={bi === 0} items={b.items.map((it: any) => ({ src: img(slug!, it.src), alt: it.caption.replace(/^Fig\. \d+ — /, ''), caption: it.caption, bg: it.bg, contain: it.fit === 'contain' }))} />
+    <JRow eager={bi === 0} items={b.items.map((it: any) => ({ raw: !!it.raw, src: it.raw ? ({ src: it.raw, width: it.w, height: it.h } as any) : img(slug!, it.src), alt: it.caption.replace(/^Fig\. \d+ — /, ''), caption: it.caption, bg: it.bg, contain: it.fit === 'contain' }))} />
   ))}
 </section>
 

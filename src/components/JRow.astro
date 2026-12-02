@@ -3,7 +3,7 @@
 // widths are set so all images in a row share one height.
 // On phones, rows of 3+ are split into rows of 2.
 import { Image } from 'astro:assets';
-interface Item { src: ImageMetadata; alt: string; caption?: string; href?: string; label?: string; bg?: boolean; contain?: boolean }
+interface Item { raw?: boolean; src: ImageMetadata; alt: string; caption?: string; href?: string; label?: string; bg?: boolean; contain?: boolean }
 interface Props { items: Item[]; eager?: boolean; sizes?: string; perRow?: number }
 const { items, eager = false, perRow } = Astro.props;
 const chunk = <T,>(a: T[], n: number) => a.reduce<T[][]>((r, x, i) => (i % n ? r[r.length - 1].push(x) : r.push([x]), r), []);
@@ -23,7 +23,9 @@ const total = (row: Item[]) => row.reduce((s, it) => s + it.src.width / it.src.h
         const style = solo ? `flex:none;width:min(100%, calc(86vh * ${r.toFixed(4)}));margin:0 auto` : `flex:${r.toFixed(4)} 1 0%`;
         return (
           <Tag class="jitem" href={it.href} style={style}>
-            {it.contain
+            {it.raw
+              ? <img class="rise" src={it.src.src} width={it.src.width} height={it.src.height} alt={it.alt} loading={eager ? 'eager' : 'lazy'} decoding="async" />
+              : it.contain
               ? <div class="contain-box"><Image class="rise" src={it.src} alt={it.alt} widths={[600, 1200]} sizes="50vw" loading={eager ? 'eager' : 'lazy'} /></div>
               : <Image class="rise" src={it.src} alt={it.alt} widths={[400, 700, 1000, 1500, 2200]} sizes={solo ? '(max-width: 640px) 100vw, 60vw' : `(max-width: 640px) ${cls === 'm' ? vw : 100}vw, ${vw}vw`} loading={eager ? 'eager' : 'lazy'} style={it.bg ? 'background:#fff' : undefined} />}
             {it.label ? <div class="cap"><span class="cap-name">{it.label}</span><span>{it.caption}</span></div>
