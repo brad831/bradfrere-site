@@ -83,6 +83,7 @@ const pair = [img('nts-mixed-fruit', 'nts05.png'), img('advanced-labs', 'al07.jp
 
 <script>
 // name cycle: Brad -> Future -> Saint Frere. Crossfade + smooth width change (no per-letter reflow).
+// Width is only pinned during a change; between changes the slot sizes itself, so fonts/resizes can't misalign it.
 const al = document.querySelector<HTMLElement>('.alias');
 if (al && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
   const names: string[] = JSON.parse(al.dataset.names || '[]');
@@ -91,22 +92,26 @@ if (al && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
   probe.className = 'alias-probe'; probe.setAttribute('aria-hidden', 'true'); al.appendChild(probe);
   const widthOf = (t: string) => { probe.textContent = t; return probe.getBoundingClientRect().width; };
   const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
+  const frame = () => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
   let i = 0;
-  al.style.width = widthOf(names[0]) + 'px';
-  addEventListener('resize', () => { al.style.width = widthOf(names[i]) + 'px'; });
   (async () => {
+    await document.fonts.ready;
     await wait(2400);
     for (;;) {
       const next = (i + 1) % names.length;
-      out.classList.add('out');                 // fade + lift the current name
+      out.classList.add('out');
       await wait(320);
-      al.style.width = widthOf(names[next]) + 'px';   // slot glides to the new width
+      al.style.width = al.getBoundingClientRect().width + 'px';   // pin current width
+      await frame();
+      al.style.width = widthOf(names[next]) + 'px';                // glide to new width
       out.textContent = names[next];
       out.classList.remove('out'); out.classList.add('in-start');
-      await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
-      out.classList.remove('in-start');         // fade + settle the new name
+      await frame();
+      out.classList.remove('in-start');
+      await wait(480);
+      al.style.width = '';                                         // release back to natural width
       i = next;
-      await wait(i === 0 ? 4200 : 2400);
+      await wait(i === 0 ? 3700 : 1900);
     }
   })();
 }
