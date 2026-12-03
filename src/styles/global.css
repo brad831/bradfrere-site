@@ -170,8 +170,10 @@ a.wi-row:hover .wi-name{text-decoration:underline;text-underline-offset:3px}
   .work-index{padding-bottom:64px}
 }
 
-/* name typewriter */
-.alias{white-space:nowrap}
-.caret{display:inline-block;width:2px;height:.9em;margin-left:2px;background:currentColor;vertical-align:-0.08em;animation:blink 1s steps(1) infinite}
-@keyframes blink{50%{opacity:0}}
-@media (prefers-reduced-motion:reduce){.caret{display:none}}
+/* name cycle */
+.alias{display:inline-block;white-space:nowrap;vertical-align:bottom;transition:width .45s cubic-bezier(.4,0,.2,1)}
+.alias-text{display:inline-block;transition:opacity .32s ease,transform .32s ease,filter .32s ease}
+.alias-text.out{opacity:0;transform:translateY(-0.18em);filter:blur(2px)}
+.alias-text.in-start{opacity:0;transform:translateY(0.18em);filter:blur(2px);transition:none}
+.alias-probe{position:absolute;visibility:hidden;white-space:nowrap;left:-9999px}
+@media (prefers-reduced-motion:reduce){.alias{width:auto!important}}
