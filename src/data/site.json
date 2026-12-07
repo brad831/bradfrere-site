@@ -862,10 +862,11 @@
    "blocks": [
     {
      "type": "grid",
+     "label": "Looks",
      "items": [
       {
        "src": "sd01.png",
-       "ratio": "4/5",
+       "ratio": "",
        "caption": "Fig. 01 — Poet shirt, FW24 / Look 01",
        "fit": "cover",
        "bg": false
@@ -876,16 +877,11 @@
        "caption": "Fig. 02 — Audio tie, FW24 / Look 02",
        "fit": "cover",
        "bg": false
-      }
-     ]
-    },
-    {
-     "type": "full",
-     "items": [
+      },
       {
-       "src": "sd03.png",
-       "ratio": "32/7",
-       "caption": "Fig. 03 — Wordmarks",
+       "src": "sd13.png",
+       "ratio": "",
+       "caption": "Fig. 03 — Portrait-print shirt, FW24 / Look 03",
        "fit": "cover",
        "bg": false
       }
@@ -893,38 +889,86 @@
     },
     {
      "type": "grid",
-     "min": 260,
+     "label": "Warehouse",
+     "items": [
+      {
+       "src": "ig-warehouse-01.jpg",
+       "ratio": "",
+       "caption": "Fig. 04 — Poet shirt, warehouse",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "ig-warehouse-02.jpg",
+       "ratio": "",
+       "caption": "Fig. 05 — Poet shirt, profile",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "ig-tie-detail.jpg",
+       "ratio": "",
+       "caption": "Fig. 06 — Audio tie, detail",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    },
+    {
+     "type": "grid",
+     "label": "In motion",
+     "items": [
+      {
+       "video": "/media/ecs-lookbook.mp4",
+       "poster": "/media/ecs-lookbook.jpg",
+       "w": 360,
+       "h": 360,
+       "caption": "Fig. 07 — FW24 lookbook, motion"
+      },
+      {
+       "video": "/media/ecs-poet-motion.mp4",
+       "poster": "/media/ecs-poet-motion.jpg",
+       "w": 360,
+       "h": 360,
+       "caption": "Fig. 08 — Poet shirt, motion"
+      }
+     ]
+    },
+    {
+     "type": "grid",
+     "label": "The pieces",
      "items": [
       {
        "src": "sd04.png",
-       "ratio": "1/1",
-       "caption": "Fig. 04 — Poet shirt, flat",
+       "ratio": "",
+       "caption": "Fig. 09 — Poet shirt, flat",
        "fit": "cover",
        "bg": true
       },
       {
        "src": "sd06.jpg",
-       "ratio": "1/1",
-       "caption": "Fig. 05 — Portrait-print shirt, flat",
+       "ratio": "",
+       "caption": "Fig. 10 — Portrait-print shirt, flat",
        "fit": "cover",
        "bg": true
       },
       {
-       "src": "sd12.jpg",
-       "ratio": "1/1",
-       "caption": "Fig. 06 — Click to be seen",
+       "src": "ig-tie-flat.jpg",
+       "ratio": "",
+       "caption": "Fig. 11 — Audio tie, flat",
        "fit": "cover",
-       "bg": false
+       "bg": true
       }
      ]
     },
     {
      "type": "full",
+     "label": "Identity",
      "items": [
       {
-       "src": "sd10.png",
-       "ratio": "16/9",
-       "caption": "Fig. 07 — Onboarding into the static, playlist cover",
+       "src": "sd03.png",
+       "ratio": "",
+       "caption": "Fig. 12 — Wordmarks",
        "fit": "cover",
        "bg": false
       }
@@ -932,19 +976,53 @@
     },
     {
      "type": "grid",
-     "min": 340,
+     "label": "Rollout",
      "items": [
       {
-       "src": "sd08.png",
-       "ratio": "1/1",
-       "caption": "Fig. 08 — FW24 lookbook",
+       "src": "ig-rollout-01.jpg",
+       "ratio": "",
+       "caption": "Fig. 13 — What is the sensoryDEPT?, launch teaser",
        "fit": "cover",
        "bg": false
       },
       {
-       "src": "sd13.png",
-       "ratio": "1/1",
-       "caption": "Fig. 09 — Portrait-print shirt, look",
+       "src": "ig-rollout-02.jpg",
+       "ratio": "",
+       "caption": "Fig. 14 — FW24 launch post",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "sd12.jpg",
+       "ratio": "",
+       "caption": "Fig. 15 — Click to be seen",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    },
+    {
+     "type": "grid",
+     "label": "Sleeves",
+     "items": [
+      {
+       "src": "ig-sleeve-moma.jpg",
+       "ratio": "",
+       "caption": "Fig. 16 — Live From The MoMA, single",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "ig-sleeve-california.jpg",
+       "ratio": "",
+       "caption": "Fig. 17 — California (What Will We Become), single",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "ig-sleeve-savage.jpg",
+       "ratio": "",
+       "caption": "Fig. 18 — Savage Times We're In Yeah?, single",
        "fit": "cover",
        "bg": false
       }

@@ -30,7 +30,8 @@ const ratio = (r: string) => r.replace('/', ' / ');
 
 <section class="gallery">
   {p.blocks.map((b: any, bi: number) => (
-    <JRow eager={bi === 0} items={b.items.map((it: any) => ({ raw: !!it.raw, src: it.raw ? ({ src: it.raw, width: it.w, height: it.h } as any) : img(slug!, it.src), alt: it.caption.replace(/^Fig\. \d+ — /, ''), caption: it.caption, bg: it.bg, contain: it.fit === 'contain' }))} />
+    <>{b.label && <p class="glabel">{b.label}</p>}
+    <JRow eager={bi === 0} items={b.items.map((it: any) => ({ video: it.video, raw: !!it.raw, src: it.raw || it.video ? ({ src: it.raw || it.poster, width: it.w, height: it.h } as any) : img(slug!, it.src), alt: it.caption.replace(/^Fig\. \d+ — /, ''), caption: it.caption, bg: it.bg, contain: it.fit === 'contain' }))} /></>
   ))}
 </section>
 

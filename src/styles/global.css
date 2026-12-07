@@ -177,3 +177,9 @@ a.wi-row:hover .wi-name{text-decoration:underline;text-underline-offset:3px}
 .alias-text.in-start{opacity:0;transform:translateY(0.18em);filter:blur(2px);transition:none}
 .alias-probe{position:absolute;visibility:hidden;white-space:nowrap;left:-9999px}
 @media (prefers-reduced-motion:reduce){.alias{width:auto!important}}
+
+/* gallery chapter labels + video rows */
+.glabel{margin:56px 0 12px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.gallery>.glabel:first-child{margin-top:0}
+.jrow.center{justify-content:center}
+.jitem video{display:block;width:100%;height:auto;background:#000}
