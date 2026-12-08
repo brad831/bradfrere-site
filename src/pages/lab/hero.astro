@@ -3,7 +3,7 @@ import { Image } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
 import Header from '../../components/Header.astro';
 import JRow from '../../components/JRow.astro';
-import Globe from '../../components/Globe.astro';
+import IndexHero from '../../components/IndexHero.astro';
 import { ordered, archive, img } from '../../lib';
 const featured = ordered.slice(0, 4);
 const featCaps: Record<string, string> = {
@@ -25,7 +25,7 @@ const pair = [img('nts-mixed-fruit', 'nts05.png'), img('advanced-labs', 'al07.jp
   <a class="cta" href="#contact">Start a project →</a>
 </section>
 
-<Globe />
+<IndexHero />
 
 <section class="index" id="index">
   <div class="index-head">
