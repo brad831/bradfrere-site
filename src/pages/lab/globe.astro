@@ -1,0 +1,142 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../../layouts/Base.astro';
+import Header from '../../components/Header.astro';
+import JRow from '../../components/JRow.astro';
+import Globe from '../../components/Globe.astro';
+import { ordered, archive, img } from '../../lib';
+const featured = ordered.slice(0, 4);
+const featCaps: Record<string, string> = {
+  'experimental-club-solutions': 'Audio tie, FW24',
+  'domain': 'Episode art, ultramarine',
+  'advanced-nutrients': 'Launch key visual, Elite Series',
+  'millersroom': 'Classic, campaign poster',
+};
+const filters = ['All', 'Identity', 'Packaging', 'Campaign', 'Apparel', 'Music'];
+const rows = [...ordered.map((p) => ({ ...p, href: `/work/${p.slug}/` })), ...archive];
+const pair = [img('nts-mixed-fruit', 'nts05.png'), img('advanced-labs', 'al07.jpg')];
+---
+<Base title="Brad Frere — Independent creative direction, Los Angeles" description="Brad Frere is an independent creative director in Los Angeles building brand worlds: identity, products, campaigns and sound." ogImage={img('experimental-club-solutions', ordered[0].thumb)} noindex>
+<Header home />
+<main>
+<section class="g12 intro">
+  <h1>I'm <span class="alias" data-names='["Brad","Future","Saint Frere"]' aria-label="Brad"><span class="alias-text">Brad</span></span>, an independent creative director in Los Angeles. I build <span class="serif">brand worlds</span>: the identity, products, campaigns and sound that make a brand feel like a place you can step into.</h1>
+  <p>10+ years in creative direction. Since 2020, I have built and led the in-house creative department of a global brand sold in 110+ markets. Collaborations with Jordan Brand, Soho House, Ron Herman and NTS Radio. Founder of Experimental Club Solutions.</p>
+  <a class="cta" href="#contact">Start a project →</a>
+</section>
+
+<Globe />
+
+<section class="index" id="index">
+  <div class="index-head">
+    <h2>Index</h2>
+    <div class="filters" role="group" aria-label="Filter projects">
+      {filters.map((f) => <button type="button" class="chip" data-filter={f} aria-pressed={f === 'All' ? 'true' : 'false'}>{f}</button>)}
+    </div>
+  </div>
+  <div class="row head" aria-hidden="true"><span>No.</span><span>Project</span><span>Work</span><span style="text-align:right">Sector</span></div>
+  {rows.map((r: any) => {
+    const Tag = r.href ? 'a' : 'div';
+    return (
+      <Tag class:list={['row', !r.thumb && 'noimg']} href={r.href} data-tags={r.tags.join(',')} data-color={r.color} data-text={r.colorText} data-name={r.name}>
+        {r.thumb ? <Image class="thumb" src={img(r.slug, r.thumb)} alt="" widths={[160, 480]} sizes="(max-width: 640px) 72px, 240px" loading="lazy" data-preview /> : <span class="thumb blank" aria-hidden="true"></span>}
+        <span class="no"><span class="dot" style={`background:${r.color ?? '#BDBCB6'}`}></span>{r.no}</span>
+        <span class="name">{r.name}</span>
+        <span class="work">{r.work}</span>
+        <span class="sector">{r.indexSector}</span>
+      </Tag>
+    );
+  })}
+  <div class="preview" aria-hidden="true"><img alt="" /><p></p></div>
+</section>
+
+<section class="pair">
+  <JRow items={[{ src: pair[0], alt: 'NTS Radio Mixed Fruit label family', bg: true }, { src: pair[1], alt: 'Advanced Labs packaging' }]} />
+</section>
+
+<section class="g12 info" id="info">
+  <h2 class="span-label">How I work</h2>
+  <div class="span-wide cols3">
+    <div><p class="t">Brand worlds</p><p>Identity, architecture and art direction for brands being built or rebuilt.</p></div>
+    <div><p class="t">Campaigns</p><p>Launches, collections and collaborations, from first idea to the last asset.</p></div>
+    <div><p class="t">External creative director</p><p>Ongoing leadership for a small number of brands at a time.</p></div>
+  </div>
+  <h2 class="span-label">Selected clients</h2>
+  <div class="span-wide">
+    <p class="clients">Advanced Nutrients, Advanced Labs, Beautycon, Cool&amp;Casual Studios, HAPPYNOTPERFECT, Jordan Brand*, MILLERSROOM., NTS Radio, Ron Herman*, Soho House*</p>
+    <p class="foot-note" style="margin-top:12px">* Through MILLERSROOM. collaborations</p>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="g12">
+    <h2 class="span-label" style="margin:0;font-size:14px;font-weight:600">Contact</h2>
+    <div class="span-wide">
+      <a class="mail" href="mailto:brad@bradfrere.co?subject=New%20project">brad@bradfrere.co</a>
+      <p class="muted2" style="margin:16px 0 0;color:var(--muted2)">Open to select projects and creative direction retainers.</p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer"><span>© 2026 Brad Frere</span><span>Los Angeles, CA</span></footer>
+
+<script>
+// name cycle: Brad -> Future -> Saint Frere. Crossfade + smooth width change (no per-letter reflow).
+// Width is only pinned during a change; between changes the slot sizes itself, so fonts/resizes can't misalign it.
+const al = document.querySelector<HTMLElement>('.alias');
+if (al && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const names: string[] = JSON.parse(al.dataset.names || '[]');
+  const out = al.querySelector<HTMLElement>('.alias-text')!;
+  const probe = document.createElement('span');
+  probe.className = 'alias-probe'; probe.setAttribute('aria-hidden', 'true'); al.appendChild(probe);
+  const widthOf = (t: string) => { probe.textContent = t; return probe.getBoundingClientRect().width; };
+  const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
+  const frame = () => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+  let i = 0;
+  (async () => {
+    await document.fonts.ready;
+    await wait(2400);
+    for (;;) {
+      const next = (i + 1) % names.length;
+      out.classList.add('out');
+      await wait(320);
+      al.style.width = al.getBoundingClientRect().width + 'px';   // pin current width
+      await frame();
+      al.style.width = widthOf(names[next]) + 'px';                // glide to new width
+      out.textContent = names[next];
+      out.classList.remove('out'); out.classList.add('in-start');
+      await frame();
+      out.classList.remove('in-start');
+      await wait(480);
+      al.style.width = '';                                         // release back to natural width
+      i = next;
+      await wait(i === 0 ? 3700 : 1900);
+    }
+  })();
+}
+const chips = document.querySelectorAll<HTMLButtonElement>('.chip');
+const rows = document.querySelectorAll<HTMLElement>('.row:not(.head)');
+chips.forEach((c) => c.addEventListener('click', () => {
+  const f = c.dataset.filter!;
+  chips.forEach((x) => x.setAttribute('aria-pressed', String(x === c)));
+  rows.forEach((r) => { r.hidden = f !== 'All' && !(r.dataset.tags || '').split(',').includes(f); });
+}));
+if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
+  const pv = document.querySelector<HTMLElement>('.preview')!;
+  const pimg = pv.querySelector('img')!; const pcap = pv.querySelector('p')!;
+  rows.forEach((r) => {
+    const t = r.querySelector<HTMLImageElement>('img[data-preview]');
+    if (!t) return;
+    r.addEventListener('mouseenter', () => {
+      pimg.src = t.currentSrc || t.src; pv.style.background = r.dataset.color || '#141414';
+      pcap.textContent = r.dataset.name || ''; pcap.style.color = r.dataset.text || '#fff'; pv.classList.add('on');
+    });
+    r.addEventListener('mousemove', (e) => {
+      const x = Math.min(e.clientX + 24, innerWidth - 260); const y = Math.max(16, Math.min(e.clientY - 160, innerHeight - 340));
+      pv.style.transform = `translate(${x}px, ${y}px)`;
+    });
+    r.addEventListener('mouseleave', () => pv.classList.remove('on'));
+  });
+}
+</script>
+</Base>

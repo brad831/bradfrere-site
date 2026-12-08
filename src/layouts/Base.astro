@@ -3,8 +3,8 @@ import '@fontsource-variable/inter';
 import '@fontsource/newsreader/500-italic.css';
 import '../styles/global.css';
 import { getImage } from 'astro:assets';
-interface Props { title: string; description: string; ogImage?: ImageMetadata; theme?: Record<string, string>; }
-const { title, description, ogImage, theme } = Astro.props;
+interface Props { title: string; description: string; ogImage?: ImageMetadata; theme?: Record<string, string>; noindex?: boolean; }
+const { title, description, ogImage, theme, noindex } = Astro.props;
 const og = ogImage ? await getImage({ src: ogImage, width: 1200, height: 630, fit: 'cover', format: 'jpg' }) : null;
 const vars = theme ? `--bg:${theme.bg};--fg:${theme.fg};--muted:${theme.muted};--muted2:${theme.muted2};--rule:${theme.rule};--hover:${theme.hover}` : '';
 const canonical = new URL(Astro.url.pathname, Astro.site);
@@ -16,6 +16,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
 <meta name="description" content={description}>
+{noindex && <meta name="robots" content="noindex, nofollow">}
 <link rel="canonical" href={canonical}>
 <meta property="og:type" content="website">
 <meta property="og:title" content={title}>

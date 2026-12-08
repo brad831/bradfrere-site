@@ -1,0 +1,115 @@
+---
+// Image globe: every tile keeps its own aspect ratio (equal area, not equal shape).
+// Drag to spin (with momentum), idle auto-spin, click a tile to open the full image.
+import { getImage } from 'astro:assets';
+import { ordered, img } from '../lib';
+
+const PER = 4;          // images per project
+const AREA = 146;       // tile size: sqrt of each tile's area, in px
+const tiles: any[] = [];
+for (const p of ordered) {
+  const srcs = [p.thumb, ...p.blocks.flatMap((b: any) => b.items.map((it: any) => it.src)).filter((s: any) => s && s !== p.thumb)].slice(0, PER);
+  for (const s of srcs) {
+    const meta = img(p.slug, s);
+    const r = Math.min(2, Math.max(0.5, meta.width / meta.height));
+    const w = Math.round(AREA * Math.sqrt(r)), h = Math.round(AREA / Math.sqrt(r));
+    const thumb = await getImage({ src: meta, width: w * 2, format: 'webp' });
+    const full = await getImage({ src: meta, width: Math.min(1800, meta.width), format: 'webp' });
+    tiles.push({ name: p.name, href: `/work/${p.slug}/`, w, h, thumb: thumb.src, full: full.src, fw: full.attributes.width ?? meta.width, fh: full.attributes.height ?? meta.height });
+  }
+}
+// spread projects around the sphere instead of clumping each project's images together
+const order = tiles.map((_, i) => i).sort((a, b) => (a % PER) - (b % PER) || a - b);
+const N = tiles.length, GA = Math.PI * (3 - Math.sqrt(5));
+const placed = order.map((ti, i) => {
+  const y = 1 - 2 * (i + 0.5) / N;
+  const lat = (Math.asin(y) * 180) / Math.PI;
+  const lon = ((i * GA * 180) / Math.PI) % 360;
+  return { ...tiles[ti], tf: `rotateY(${lon.toFixed(2)}deg) rotateX(${lat.toFixed(2)}deg) translateZ(var(--R))` };
+});
+---
+<section class="globe" aria-label="Selected work, as a globe">
+  <p class="globe-hint">Drag to spin · Click any image</p>
+  <div class="globe-stage" data-globe>
+    <div class="globe-scale">
+      <div class="globe-ball" data-ball>
+        {placed.map((t) => (
+          <button type="button" class="gtile" style={`width:${t.w}px;height:${t.h}px;margin:${-t.h / 2}px 0 0 ${-t.w / 2}px;transform:${t.tf}`}
+            data-name={t.name} data-href={t.href} data-full={t.full} data-fw={t.fw} data-fh={t.fh} aria-label={`Open ${t.name}`}>
+            <img src={t.thumb} alt="" width={t.w} height={t.h} draggable="false" loading="eager" decoding="async" />
+          </button>
+        ))}
+      </div>
+    </div>
+  </div>
+  <div class="globe-view" data-view hidden>
+    <figure>
+      <img alt="" data-view-img />
+      <figcaption><span data-view-name></span><a data-view-link href="#">View case study →</a><button type="button" data-view-close>Back to globe</button></figcaption>
+    </figure>
+  </div>
+</section>
+
+<style>
+  .globe{position:relative;padding:0 var(--pad)}
+  .globe-hint{margin:0 0 8px;font-size:13px;color:var(--muted)}
+  .globe-stage{--R:370px;position:relative;height:min(86vh,940px);display:flex;align-items:center;justify-content:center;perspective:1600px;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none;overflow:hidden}
+  .globe-stage.dragging{cursor:grabbing}
+  .globe-scale{transform-style:preserve-3d;transform:scale(var(--s,1))}
+  .globe-ball{position:relative;width:0;height:0;transform-style:preserve-3d;will-change:transform}
+  .gtile{position:absolute;left:0;top:0;padding:0;border:0;background:var(--soft);cursor:pointer;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+  .gtile img{display:block;width:100%;height:100%;pointer-events:none}
+  .gtile:focus-visible{outline:2px solid var(--fg);outline-offset:3px}
+  .globe-view{position:fixed;inset:0;z-index:50;background:color-mix(in srgb,var(--bg) 96%,transparent);display:flex;align-items:center;justify-content:center;padding:72px var(--pad) var(--pad)}
+  .globe-view[hidden]{display:none}
+  .globe-view figure{margin:0;display:flex;flex-direction:column;gap:14px;align-items:center;max-width:100%;max-height:100%}
+  .globe-view img{display:block;max-width:100%;max-height:calc(100vh - 170px);width:auto;height:auto}
+  .globe-view figcaption{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:center;font-size:15px}
+  .globe-view figcaption span{font-weight:600}
+  .globe-view figcaption a{color:inherit}
+  .globe-view figcaption button{font:inherit;font-size:14px;background:none;color:inherit;border:1px solid currentColor;padding:8px 14px;cursor:pointer}
+  @media (max-width:640px){.globe-stage{height:72vh}}
+</style>
+
+<script>
+  const stage = document.querySelector<HTMLElement>('[data-globe]');
+  const ball = document.querySelector<HTMLElement>('[data-ball]');
+  const view = document.querySelector<HTMLElement>('[data-view]');
+  if (stage && ball && view) {
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const AUTO = reduce ? 0 : 0.12;
+    let rx = -10, ry = 0, vx = 0, vy = AUTO, dragging = false, moved = 0, lx = 0, ly = 0, open = false, visible = true;
+    const fit = () => stage.style.setProperty('--s', String(Math.min(1, stage.clientWidth / 980, stage.clientHeight / 980)));
+    fit(); addEventListener('resize', fit);
+    const draw = () => { ball.style.transform = `rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg)`; };
+    const tick = () => {
+      if (!dragging && !open && visible) { vy = vy * 0.95 + AUTO * 0.05; vx *= 0.92; rx = Math.max(-60, Math.min(60, rx + vx)); ry += vy; draw(); }
+      requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick); draw();
+    new IntersectionObserver(([e]) => { visible = e.isIntersecting; }).observe(stage);
+    stage.addEventListener('pointerdown', (e) => { dragging = true; moved = 0; lx = e.clientX; ly = e.clientY; stage.classList.add('dragging'); });
+    addEventListener('pointermove', (e) => {
+      if (!dragging) return;
+      const dx = e.clientX - lx, dy = e.clientY - ly; lx = e.clientX; ly = e.clientY; moved += Math.abs(dx) + Math.abs(dy);
+      vy = dx * 0.28; vx = -dy * 0.28; rx = Math.max(-60, Math.min(60, rx + vx)); ry += vy; draw();
+    });
+    addEventListener('pointerup', () => { dragging = false; stage.classList.remove('dragging'); });
+    addEventListener('pointercancel', () => { dragging = false; stage.classList.remove('dragging'); });
+
+    const vImg = view.querySelector<HTMLImageElement>('[data-view-img]')!;
+    const vName = view.querySelector<HTMLElement>('[data-view-name]')!;
+    const vLink = view.querySelector<HTMLAnchorElement>('[data-view-link]')!;
+    let last: HTMLElement | null = null;
+    const close = () => { view.hidden = true; open = false; last?.focus(); };
+    stage.querySelectorAll<HTMLButtonElement>('.gtile').forEach((b) => b.addEventListener('click', () => {
+      if (moved > 6) return;
+      last = b; vImg.src = b.dataset.full!; vImg.width = +b.dataset.fw!; vImg.height = +b.dataset.fh!; vImg.alt = b.dataset.name!;
+      vName.textContent = b.dataset.name!; vLink.href = b.dataset.href!; view.hidden = false; open = true;
+      view.querySelector<HTMLButtonElement>('[data-view-close]')!.focus();
+    }));
+    view.querySelector('[data-view-close]')!.addEventListener('click', close);
+    view.addEventListener('click', (e) => { if (e.target === view) close(); });
+    addEventListener('keydown', (e) => { if (e.key === 'Escape' && open) close(); });
+  }
+</script>
