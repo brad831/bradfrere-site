@@ -179,6 +179,68 @@
        "bg": false
       }
      ]
+    },
+    {
+     "type": "grid",
+     "label": "Landing page",
+     "draft": true,
+     "items": [
+      {
+       "src": "lp-burst-1.jpg",
+       "ratio": "",
+       "caption": "Fig. 13 — 8GEN Performance Pack, landing page hero / frame 001",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "lp-burst-40.jpg",
+       "ratio": "",
+       "caption": "Fig. 14 — Scroll-driven burst / frame 040",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "lp-burst-124.jpg",
+       "ratio": "",
+       "caption": "Fig. 15 — Flavor, fully open / frame 124",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
+    },
+    {
+     "type": "grid",
+     "draft": true,
+     "items": [
+      {
+       "src": "lp-pack-prime.png",
+       "ratio": "",
+       "caption": "Fig. 16 — CS2 Prime",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "lp-pack-push.png",
+       "ratio": "",
+       "caption": "Fig. 17 — CS2 Push",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "lp-pack-bgr.png",
+       "ratio": "",
+       "caption": "Fig. 18 — BGR",
+       "fit": "cover",
+       "bg": false
+      },
+      {
+       "src": "lp-pack-ovr.png",
+       "ratio": "",
+       "caption": "Fig. 19 — OVR",
+       "fit": "cover",
+       "bg": false
+      }
+     ]
     }
    ],
    "stats": [

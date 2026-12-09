@@ -1,0 +1,10 @@
+---
+// Hidden staging: case studies with draft blocks shown. noindex, not linked, not in sitemap.
+import CaseStudy from '../../components/CaseStudy.astro';
+import { order } from '../../lib';
+export function getStaticPaths() {
+  return order.map((slug) => ({ params: { slug } }));
+}
+const { slug } = Astro.params;
+---
+<CaseStudy slug={slug!} drafts />
